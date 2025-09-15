@@ -1,0 +1,78 @@
+{
+    "InternalPDFViewer": {
+        "Embedded": true,
+        "File": "../../Github/homeworks/Adaptive control/project/report/main.pdf"
+    },
+    "Session": {
+        "Bookmarks": [
+            {
+                "bookmarkNumber": 1,
+                "fileName": "../../Github/mastersThesis/controlEngineering/proposal/document.tex",
+                "lineNumber": -1,
+                "text": "document.tex\n"
+            }
+        ],
+        "CurrentFile": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p4.tex",
+        "FileVersion": 1,
+        "Files": [
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/main.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 0
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/part1.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 0
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p1.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 0
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p2.tex",
+                "FirstLine": 2,
+                "FoldedLines": "",
+                "Line": 0
+            },
+            {
+                "Col": 102,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p3.tex",
+                "FirstLine": 67,
+                "FoldedLines": "",
+                "Line": 63
+            },
+            {
+                "Col": 17,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p4.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 6
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p5.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 0
+            }
+        ],
+        "MasterFile": "",
+        "VerticalSplit": true
+    }
+}

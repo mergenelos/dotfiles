@@ -1,0 +1,60 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/format.tex",
+    "labels": [
+    ],
+    "modified": "Thu Jul 17 04:17:17 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "problem",
+            "\\end{problem}"
+        ],
+        [
+            "problem",
+            "\\begin{problem}"
+        ],
+        [
+            "",
+            "%color%bg"
+        ],
+        [
+            "\\theFancyVerbLine",
+            "\\theFancyVerbLine"
+        ],
+        [
+            "code",
+            "\\end{code}"
+        ],
+        [
+            "code",
+            "\\begin{code}"
+        ],
+        [
+            "code",
+            "\\begin{code}"
+        ],
+        [
+            "code",
+            "\\end{code}"
+        ],
+        [
+            "matlabcode",
+            "\\end{matlabcode}"
+        ],
+        [
+            "matlabcode",
+            "\\begin{matlabcode}"
+        ]
+    ]
+}

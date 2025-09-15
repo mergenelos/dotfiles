@@ -1,0 +1,66 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/preamble.tex",
+    "labels": [
+    ],
+    "modified": "Thu Jul 17 04:17:17 2025",
+    "packages": [
+        "#physics",
+        "shortlabels#enumitem",
+        "#framed",
+        "#listings",
+        "#datetime",
+        "section#placeins",
+        "#import",
+        "#times",
+        "obeyspaces#url",
+        "newfloat#minted",
+        "#cite",
+        "#csquotes",
+        "#epstopdf",
+        "#subcaption",
+        "#multicol",
+        "#titlesec",
+        "#hyperref",
+        "#nameref",
+        "#float",
+        "#tcolorboxlibraryminted",
+        "a4paper, 12pt#latex-document",
+        "a4paper, 12pt#tex",
+        "english#babel",
+        "#dsfont",
+        "#color",
+        "#xcolor",
+        "#mathrsfs",
+        "most#tcolorbox",
+        "#amsmath",
+        "#amssymb",
+        "notindex,nottoc#tocbibind",
+        "#enumerate",
+        "#caption",
+        "#tabularx",
+        "#tcolorboxlibrarybreakable",
+        "#tcolorboxlibraryskins",
+        "#fvextra",
+        "#esint",
+        "#amsthm",
+        "margin = 1in#geometry",
+        "#amsfonts",
+        "#graphicx"
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "",
+            "%color%links"
+        ]
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Downloads/Telegram Desktop/Assignment 3/report/sections/prerequisites.tex",
+    "labels": [
+        "fig:preStepResponse",
+        "code:preSineResponse",
+        "fig:preSineResponse",
+        "code:preFrequencyResponse",
+        "eq:preTransferFunction",
+        "eq:preTransferFunction2",
+        "code:preSettelingTime",
+        "fig:preFrequencyResponse"
+    ],
+    "modified": "Fri Apr 11 22:27:34 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "2#Prerequisites#0"
+    ],
+    "usercommands": [
+    ]
+}

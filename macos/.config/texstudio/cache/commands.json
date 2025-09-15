@@ -1,0 +1,80 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/commands.tex",
+    "labels": [
+    ],
+    "modified": "Thu Jul 17 04:17:17 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "\\Ham",
+            "\\Ham"
+        ],
+        [
+            "\\riccitensor",
+            "\\riccitensor{}{}{}{}{}"
+        ],
+        [
+            "\\transpose",
+            "\\transpose{}"
+        ],
+        [
+            "\\rint",
+            "\\rint{}{}"
+        ],
+        [
+            "\\bigcdot@@",
+            "\\bigcdot@@{}{}"
+        ],
+        [
+            "\\Rint",
+            "\\Rint{}{}{}{}"
+        ],
+        [
+            "\\riemanncurvature",
+            "\\riemanncurvature{}{}{}{}{}"
+        ],
+        [
+            "\\Int",
+            "\\Int"
+        ],
+        [
+            "\\bigcdot",
+            "\\bigcdot"
+        ],
+        [
+            "\\eu",
+            "\\eu"
+        ],
+        [
+            "\\christoffelsecond",
+            "\\christoffelsecond{}{}{}{}"
+        ],
+        [
+            "\\im",
+            "\\im"
+        ],
+        [
+            "\\grado",
+            "\\grado"
+        ],
+        [
+            "\\Tr",
+            "\\Tr"
+        ],
+        [
+            "\\covariantriemanncurvature",
+            "\\covariantriemanncurvature{}{}{}{}{}"
+        ]
+    ]
+}

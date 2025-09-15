@@ -1,0 +1,183 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+        "/Users/mergenelos/Github/homeworks/Adaptive control/project/presentation/main.bib#main.bib"
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/presentation/template_Beamer.tex",
+    "labels": [
+    ],
+    "modified": "Mon Dec 23 02:13:10 2024",
+    "packages": [
+        "utf8#inputenc",
+        "#graphicx",
+        "expert#mathdesign",
+        "#lmodern",
+        "18p#class-beamer",
+        "18p#latex-document",
+        "18p#tex",
+        "protrusion=true,expansion=true,tracking=true,kerning=true#microtype",
+        "#beamerthemeALUF",
+        "backend=biber#biblatex"
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "2#Outline#35",
+        "7#Outline#37",
+        "2#Introduction#51",
+        "7#What is the Problem?#53",
+        "7#Why Finite-Time Control?#61",
+        "7#Contribution#73",
+        "2#Formulation#82",
+        "7#System Representation#84",
+        "7#Control Objective#106",
+        "2#Control#112",
+        "7#Key Components of Control Strategy#114",
+        "7#Backstepping#124",
+        "7#Fuzzy Logic Systems#128",
+        "7#Adaptive Control#132",
+        "7#Hysteretic Quantizer#136",
+        "2#Adaptive#141",
+        "7#Controller and Adaptive Law Design#143",
+        "7#Controller and Adaptive Law Design#152",
+        "7#Controller and Adaptive Law Design#166",
+        "7#Controller and Adaptive Law Design#179",
+        "2#Stability#192",
+        "7#Stability Analysis#194",
+        "7#Theorem 1 (Main Result)#208",
+        "2#Python#217",
+        "7#Python Implementation Overview#219",
+        "2#Simulation#234",
+        "7#System Output vs. Reference Signal#236",
+        "7#State Variable $z_2$#248",
+        "7#Adaptive Parameters#259",
+        "7#Quantizer Output#271",
+        "2#Conclusion#283",
+        "7#Conclusion#285"
+    ],
+    "usercommands": [
+        [
+            "",
+            "\\varphi_n"
+        ],
+        [
+            "",
+            "\\phi_n"
+        ],
+        [
+            "",
+            "\\dot{z}"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\lambda_0"
+        ],
+        [
+            "",
+            "\\theta_2"
+        ],
+        [
+            "",
+            "\\theta_1"
+        ],
+        [
+            "",
+            "\\phi_i"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ],
+        [
+            "",
+            "\\eta_1"
+        ],
+        [
+            "\\myfont",
+            "\\myfont"
+        ],
+        [
+            "",
+            "\\lambda_1"
+        ],
+        [
+            "",
+            "\\theta_i"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\bar{z}"
+        ],
+        [
+            "",
+            "\\varphi_i"
+        ],
+        [
+            "",
+            "\\bar{z}"
+        ],
+        [
+            "",
+            "\\phi_i"
+        ],
+        [
+            "",
+            "\\dot{z}"
+        ],
+        [
+            "",
+            "\\varphi_i"
+        ],
+        [
+            "",
+            "\\phi_i"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ],
+        [
+            "",
+            "\\lambda_1"
+        ],
+        [
+            "",
+            "\\lambda_0"
+        ],
+        [
+            "",
+            "\\dot{V}"
+        ],
+        [
+            "",
+            "\\alpha_1"
+        ]
+    ]
+}

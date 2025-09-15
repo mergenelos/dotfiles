@@ -1,0 +1,37 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/sections/sections/p4.tex",
+    "labels": [
+        "fig:fig41",
+        "fig:fig42",
+        "fig:fig43",
+        "fig:fig44"
+    ],
+    "modified": "Fri Jul 25 18:05:20 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "3#Results#1",
+        "4#Figure 1: System Output vs. Reference Signal#4",
+        "4#Figure 2: State Variable $z_2$#14",
+        "4#Figure 3: Adaptive Parameters#24",
+        "4#Figure 4: Quantizer Output#34"
+    ],
+    "usercommands": [
+        [
+            "",
+            "\\theta_2"
+        ],
+        [
+            "",
+            "\\theta_1"
+        ]
+    ]
+}

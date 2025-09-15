@@ -1,0 +1,61 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+        "/Users/mergenelos/Downloads/thesis-template-master-main/styles/common.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/info.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/title.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/abstract-eng.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/literature.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/title-eng.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/bibs/bibs.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/acknowledge.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/declaration.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/conclusions.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/styles/custom.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/preliminaries.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/results.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/besmellah.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/signatures.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/abstract.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/appendix.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/introduction.tex",
+        "/Users/mergenelos/Downloads/thesis-template-master-main/front/dictionary.tex"
+    ],
+    "filename": "/Users/mergenelos/Downloads/thesis-template-master-main/thesis.tex",
+    "labels": [
+    ],
+    "modified": "Sun May 5 22:04:57 2024",
+    "packages": [
+        "oneside,a4paper,12pt#class-book",
+        "oneside,a4paper,12pt#latex-document",
+        "oneside,a4paper,12pt#tex"
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "-1#styles/common.tex#14",
+        "-1#styles/custom.tex#15",
+        "-1#front/info#22",
+        "-1#front/template/title#25",
+        "-1#front/template/besmellah.tex#26",
+        "-1#front/template/signatures#28",
+        "-1#front/template/declaration#29",
+        "-1#front/acknowledge#34",
+        "-1#front/abstract#35",
+        "-1#chapters/introduction#49",
+        "-1#chapters/preliminaries#50",
+        "-1#chapters/literature#51",
+        "-1#chapters/results#52",
+        "-1#chapters/conclusions#53",
+        "-1#bibs/bibs#58",
+        "-1#front/dictionary#59",
+        "-1#chapters/appendix#65",
+        "-1#front/abstract-eng#73",
+        "-1#front/template/title-eng#74"
+    ],
+    "usercommands": [
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/sections/Part1Subsections/q3.tex",
+    "labels": [
+        "code:sstr31",
+        "code:sstr31",
+        "code:sstr31",
+        "code:sstr31",
+        "code:sstr31",
+        "code:sstr31",
+        "code:sstr31"
+    ],
+    "modified": "Thu Jul 17 04:17:17 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "2#The Python Implementation#1",
+        "3#Parameter and System Setup#4",
+        "3#The Hysteretic Quantizer Class#35",
+        "3#The Core System Model Function#69",
+        "3#Solving the System and Plotting#153"
+    ],
+    "usercommands": [
+        [
+            "",
+            "\\sigma_{11}"
+        ],
+        [
+            "",
+            "\\eta_1"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ]
+    ]
+}

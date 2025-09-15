@@ -1,0 +1,41 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q3.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q6.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q4.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q5.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q8.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q1.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q7.tex",
+        "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/Part2Subsections/q2.tex"
+    ],
+    "filename": "/Volumes/makOut/Documents/University/Adaptive/assignments/assignment2/report/sections/part2.tex",
+    "labels": [
+        "code:str01",
+        "code:str02"
+    ],
+    "modified": "Thu May 1 21:46:18 2025",
+    "packages": [
+    ],
+    "refs": [
+        "code:str02",
+        "code:str01"
+    ],
+    "toc": [
+        "2#STR for minimum phase system#1",
+        "-1#Part2Subsections/q1.tex#58",
+        "-1#Part2Subsections/q2.tex#59",
+        "-1#Part2Subsections/q3.tex#60",
+        "-1#Part2Subsections/q4.tex#61",
+        "-1#Part2Subsections/q5.tex#62",
+        "-1#Part2Subsections/q6.tex#63",
+        "-1#Part2Subsections/q7.tex#64",
+        "-1#Part2Subsections/q8.tex#65"
+    ],
+    "usercommands": [
+    ]
+}

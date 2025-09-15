@@ -1,0 +1,64 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Downloads/thesis-template-master-main/styles/common.tex",
+    "labels": [
+    ],
+    "modified": "Tue Jun 3 08:28:54 2025",
+    "packages": [
+        "#titlesec",
+        "#algpseudocode",
+        "#amsmath",
+        "#amssymb",
+        "left=25mm,right=30mm,top=30mm,bottom=25mm#geometry",
+        "#cite",
+        "#comment",
+        "#wrapfig",
+        "#subfig",
+        "#graphicx",
+        "#xepersian",
+        "#zref-abspage",
+        "#perpage",
+        "#titlesec",
+        "#multicol",
+        "#adjustbox",
+        "#xcolor",
+        "figureposition=bottom,tableposition=top,font={small,bf},labelfont=bf#caption",
+        "mathscr#euscript",
+        "#float",
+        "#siunitx",
+        "#subcaption",
+        "#algorithm",
+        "#algorithmicx",
+        "#enumitem",
+        "#multirow",
+        "colorlinks,linkcolor=blue,citecolor=blue#hyperref",
+        "colorlinks,linkcolor=blue,citecolor=blue#nameref"
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "\\dicalphabet",
+            "\\dicalphabet{}"
+        ],
+        [
+            "\\dic",
+            "\\dic{}{}"
+        ],
+        [
+            "\\sayeh",
+            "\\sayeh"
+        ],
+        [
+            "\\baselinestretch",
+            "\\baselinestretch"
+        ]
+    ]
+}

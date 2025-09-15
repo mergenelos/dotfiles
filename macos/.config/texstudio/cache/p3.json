@@ -1,0 +1,52 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/sections/sections/p3.tex",
+    "labels": [
+        "code:p34",
+        "code:p37",
+        "code:p32",
+        "code:p33",
+        "code:p31",
+        "code:p35",
+        "code:p36"
+    ],
+    "modified": "Fri Jul 25 18:14:26 2025",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "2#The Python Implementation#1",
+        "3#Parameter and System Setup#4",
+        "3#The Hysteretic Quantizer Class#33",
+        "3#The Core System Model Function#60",
+        "4#Error Calculation#65",
+        "4#Step 1: Virtual Controller and Adaptive Law#81",
+        "4#Step 2: Actual Controller and Adaptive Law#101",
+        "4#Plant Dynamics and Return Values#122",
+        "3#Solving the System and Plotting#136"
+    ],
+    "usercommands": [
+        [
+            "",
+            "\\sigma_{11}"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ],
+        [
+            "",
+            "\\eta_2"
+        ],
+        [
+            "",
+            "\\eta_1"
+        ]
+    ]
+}

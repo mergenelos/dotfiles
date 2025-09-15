@@ -1,0 +1,104 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/Downloads/thesis-template-master-main/front/info.tex",
+    "labels": [
+    ],
+    "modified": "Sun May 5 22:04:57 2024",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "\\EnglishThesisTitle",
+            "\\EnglishThesisTitle"
+        ],
+        [
+            "\\EnglishThesisDate",
+            "\\EnglishThesisDate"
+        ],
+        [
+            "\\ThesisCoSupervisor",
+            "\\ThesisCoSupervisor"
+        ],
+        [
+            "\\ThesisDegree",
+            "\\ThesisDegree"
+        ],
+        [
+            "\\EnglishThesisUniversity",
+            "\\EnglishThesisUniversity"
+        ],
+        [
+            "\\EnglishThesisAdvisor",
+            "\\EnglishThesisAdvisor"
+        ],
+        [
+            "\\ThesisSupervisor",
+            "\\ThesisSupervisor"
+        ],
+        [
+            "\\EnglishThesisCoSupervisor",
+            "\\EnglishThesisCoSupervisor"
+        ],
+        [
+            "\\ThesisAuthor",
+            "\\ThesisAuthor"
+        ],
+        [
+            "\\EnglishThesisAuthor",
+            "\\EnglishThesisAuthor"
+        ],
+        [
+            "\\EnglishThesisDepartment",
+            "\\EnglishThesisDepartment"
+        ],
+        [
+            "\\ThesisAdvisor",
+            "\\ThesisAdvisor"
+        ],
+        [
+            "\\ThesisUniversity",
+            "\\ThesisUniversity"
+        ],
+        [
+            "\\ThesisMajor",
+            "\\ThesisMajor"
+        ],
+        [
+            "\\ThesisType",
+            "\\ThesisType"
+        ],
+        [
+            "\\ThesisExaminer",
+            "\\ThesisExaminer"
+        ],
+        [
+            "\\ThesisTitle",
+            "\\ThesisTitle"
+        ],
+        [
+            "\\ThesisDepartment",
+            "\\ThesisDepartment"
+        ],
+        [
+            "\\ThesisDate",
+            "\\ThesisDate"
+        ],
+        [
+            "\\EnglishThesisDegree",
+            "\\EnglishThesisDegree"
+        ],
+        [
+            "\\EnglishThesisSupervisor",
+            "\\EnglishThesisSupervisor"
+        ]
+    ]
+}

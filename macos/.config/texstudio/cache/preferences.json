@@ -8,22 +8,23 @@
     "filename": "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/preferences.tex",
     "labels": [
     ],
-    "modified": "Thu Jul 17 04:16:33 2025",
+    "modified": "Tue Sep 16 02:41:39 2025",
     "packages": [
-        "#xcolor",
-        "#color",
-        "#xepersian",
-        "#hyperref",
-        "#nameref",
         "#amsmath",
         "#amsthm",
         "#subfigure",
         "#graphicx",
         "#epsfig",
+        "#hyperref",
+        "#nameref",
+        "#xepersian",
+        "toc,section=section,xindy,acronym,nonumberlist=true#glossaries",
         "12pt,onecolumn,a4paper#latex-document",
         "12pt,onecolumn,a4paper#tex",
         "#makeidx",
-        "toc,section=section,xindy,acronym,nonumberlist=true#glossaries"
+        "#afterpage",
+        "#xcolor",
+        "#color"
     ],
     "refs": [
     ],
@@ -31,92 +32,28 @@
     ],
     "usercommands": [
         [
-            "\\@@msglspl",
-            "\\@@msglspl{}"
-        ],
-        [
-            "\\glsgroupheading",
-            "\\glsgroupheading{}"
-        ],
-        [
-            "\\glossentry",
-            "\\glossentry{}{}"
-        ],
-        [
-            "\\printacronyms",
-            "\\printacronyms"
-        ],
-        [
-            "",
-            "%glossarystyle%myEntoFa"
-        ],
-        [
-            "\\glsgroupheading",
-            "\\glsgroupheading{}"
-        ],
-        [
-            "\\glsgroupskip",
-            "\\glsgroupskip"
-        ],
-        [
-            "\\oldglspl",
-            "\\oldglspl"
-        ],
-        [
-            "theglossary",
-            "\\begin{theglossary}"
-        ],
-        [
-            "theglossary",
-            "\\end{theglossary}"
-        ],
-        [
-            "theglossary",
-            "\\begin{theglossary}"
-        ],
-        [
-            "theglossary",
-            "\\end{theglossary}"
-        ],
-        [
-            "\\oldgls",
-            "\\oldgls"
-        ],
-        [
-            "theglossary",
-            "\\begin{theglossary}"
-        ],
-        [
-            "theglossary",
-            "\\end{theglossary}"
-        ],
-        [
-            "\\acronymname",
-            "\\acronymname"
-        ],
-        [
-            "\\Oldprintglossary",
-            "\\Oldprintglossary"
-        ],
-        [
             "\\@@msgls",
             "\\@@msgls{}"
         ],
         [
-            "",
-            "%glossarystyle%myAbbrlist"
+            "\\glsgroupskip",
+            "\\glsgroupskip"
         ],
         [
-            "\\printabbreviation",
-            "\\printabbreviation"
+            "\\@@mgls",
+            "\\@@mgls{}"
+        ],
+        [
+            "\\@@msglspl",
+            "\\@@msglspl{}"
         ],
         [
             "\\glsgroupskip",
             "\\glsgroupskip"
         ],
         [
-            "\\printglossary",
-            "\\printglossary"
+            "\\glossentry",
+            "\\glossentry{}{}"
         ],
         [
             "\\glossentry",
@@ -131,12 +68,32 @@
             "\\glossentry{}{}"
         ],
         [
-            "\\glsgroupskip",
-            "\\glsgroupskip"
+            "\\blankpage",
+            "\\blankpage"
         ],
         [
-            "\\newword",
-            "\\newword{}{}{}{}"
+            "theglossary",
+            "\\begin{theglossary}"
+        ],
+        [
+            "theglossary",
+            "\\end{theglossary}"
+        ],
+        [
+            "theglossary",
+            "\\begin{theglossary}"
+        ],
+        [
+            "theglossary",
+            "\\end{theglossary}"
+        ],
+        [
+            "",
+            "%glossarystyle%myAbbrlist"
+        ],
+        [
+            "",
+            "%glossarystyle%myEntoFa"
         ],
         [
             "\\@@mglspl",
@@ -147,8 +104,56 @@
             "\\glsgroupheading{}"
         ],
         [
-            "\\@@mgls",
-            "\\@@mgls{}"
+            "\\printacronyms",
+            "\\printacronyms"
+        ],
+        [
+            "\\newword",
+            "\\newword{}{}{}{}"
+        ],
+        [
+            "\\glsgroupheading",
+            "\\glsgroupheading{}"
+        ],
+        [
+            "\\oldglspl",
+            "\\oldglspl"
+        ],
+        [
+            "\\acronymname",
+            "\\acronymname"
+        ],
+        [
+            "theglossary",
+            "\\begin{theglossary}"
+        ],
+        [
+            "theglossary",
+            "\\end{theglossary}"
+        ],
+        [
+            "\\printglossary",
+            "\\printglossary"
+        ],
+        [
+            "\\oldgls",
+            "\\oldgls"
+        ],
+        [
+            "\\Oldprintglossary",
+            "\\Oldprintglossary"
+        ],
+        [
+            "\\glsgroupskip",
+            "\\glsgroupskip"
+        ],
+        [
+            "\\glsgroupheading",
+            "\\glsgroupheading{}"
+        ],
+        [
+            "\\printabbreviation",
+            "\\printabbreviation"
         ]
     ]
 }

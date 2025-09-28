@@ -5,43 +5,36 @@
         "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/mybib.bib#mybib"
     ],
     "childdocs": [
-        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/researchSchedule.tex",
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/introduction.tex",
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/abstractENG.tex",
         "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/preferences.tex",
         "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/previousWorks.tex",
         "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/suggestedMethod.tex",
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/glossary.tex",
         "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/abstract.tex",
-        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/introduction.tex",
-        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/titlepage.tex",
-        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/glossary.tex"
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/researchSchedule.tex",
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/titlepageENG.tex",
+        "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/titlepage.tex"
     ],
     "filename": "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/document.tex",
     "labels": [
     ],
-    "modified": "Thu Jul 17 04:16:32 2025",
+    "modified": "Tue Sep 23 07:11:01 2025",
     "packages": [
     ],
     "refs": [
-        "CDMA",
-        "BAN",
-        "Optimization",
-        "RandomVariable",
-        "RandomVariable",
-        "CDMA",
-        "BAN",
-        "CDMA",
-        "BAN",
-        "CDMA",
-        "BAN"
     ],
     "toc": [
         "-1#preferences.tex#0",
         "-1#sections/glossary.tex#1",
-        "-1#sections/titlepage.tex#21",
-        "-1#sections/abstract.tex#29",
-        "-1#sections/introduction.tex#30",
-        "-1#sections/previousWorks.tex#31",
-        "-1#sections/suggestedMethod.tex#32",
-        "-1#sections/researchSchedule.tex#33"
+        "-1#sections/titlepage.tex#6",
+        "-1#sections/abstract.tex#16",
+        "-1#sections/introduction.tex#17",
+        "-1#sections/previousWorks.tex#18",
+        "-1#sections/suggestedMethod.tex#19",
+        "-1#sections/researchSchedule.tex#20",
+        "-1#sections/abstractENG.tex#39",
+        "-1#sections/titlepageENG.tex#41"
     ],
     "usercommands": [
     ]

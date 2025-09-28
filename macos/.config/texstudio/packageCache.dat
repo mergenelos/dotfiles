@@ -171,6 +171,7 @@ ProTex.sty
 ProfCollege.sty
 ProfLabo.sty
 ProfLycee-Light.sty
+ProfLycee-Pictosbac.sty
 ProfLycee.sty
 ProfMaquette.sty
 ProfSio.sty
@@ -179,6 +180,10 @@ Q-and-A.cls
 ReadableCV.cls
 RecipeBook.cls
 ResolSysteme.sty
+RetoExtra.sty
+RetoMatematico.cls
+RetoPSTricks.cls
+RetoTikZ.cls
 Romantik.sty
 Rosario.sty
 Rothdn.sty
@@ -226,7 +231,7 @@ a4.sty
 a4wide.sty
 a5comb.sty
 aalok.cls
-aastex631.cls
+aastex701.cls
 abbrevs.sty
 abc.sty
 abidir.sty
@@ -235,6 +240,8 @@ abnt.sty
 abntex2.cls
 abntex2abrev.sty
 abntex2cite.sty
+abntexto-3-2-1-beta.cls
+abntexto-uece.cls
 abntexto.cls
 aboensis.sty
 aboxes.sty
@@ -289,6 +296,13 @@ aedpatch.sty
 aeguill.sty
 aer.sty
 aertt.sty
+aes.sty
+aeskwadraat.sty
+aeskwadraatbrief.cls
+aeskwadraatfactuur.sty
+aeskwadraatnotulen.cls
+aeskwadraatnotulen.sty
+aeskwadraattaal.sty
 aesupp.sty
 affilauthor.sty
 afonts.sty
@@ -296,6 +310,7 @@ afonts0.sty
 afonts1.sty
 afonts2.sty
 afoot.sty
+afperpack.sty
 afrikaans.sty
 afterpackage.sty
 afterpage.sty
@@ -358,7 +373,6 @@ algorithmicx.sty
 algpascal.sty
 algpseudocode.sty
 algpseudocodex.sty
-algxpar-versionchanges.sty
 algxpar.sty
 aliascnt.sty
 aliasctr.sty
@@ -621,6 +635,7 @@ bbox.sty
 bchart.sty
 bclogo.sty
 beamer-rl.cls
+beamer-varbox.sty
 beamer.cls
 beamerappendixnote.sty
 beamerarticle.sty
@@ -655,7 +670,9 @@ beamerbaseverbatim.sty
 beamercolorthemeArguelles.sty
 beamercolorthemeBFH.sty
 beamercolorthemeBerlinFU.sty
+beamercolorthemeCleanEasy.sty
 beamercolorthemeCuerna.sty
+beamercolorthemeDLRG.sty
 beamercolorthemeETII.sty
 beamercolorthemeMedStarColors.sty
 beamercolorthemeNPBT_EUFOM.sty
@@ -674,6 +691,7 @@ beamercolorthemebeaver.sty
 beamercolorthemebeetle.sty
 beamercolorthemebluesimplex.sty
 beamercolorthemebrick.sty
+beamercolorthemecatppuccin.sty
 beamercolorthemecormorant.sty
 beamercolorthemecrane.sty
 beamercolorthemedefault.sty
@@ -717,6 +735,7 @@ beamerfoils.sty
 beamerfontthemeArguelles.sty
 beamerfontthemeBFH.sty
 beamerfontthemeBerlinFU.sty
+beamerfontthemeCleanEasy.sty
 beamerfontthemeDetlevCM.sty
 beamerfontthemeNord.sty
 beamerfontthemeSaintPetersburg.sty
@@ -742,6 +761,7 @@ beamerfontthemetrigon.sty
 beamerfontthemeuantwerpen.sty
 beamerinnerthemeArguelles.sty
 beamerinnerthemeBFH.sty
+beamerinnerthemeCleanEasy.sty
 beamerinnerthemeCuerna.sty
 beamerinnerthemeSimpleDarkBlue.sty
 beamerinnerthemeSimplePlus.sty
@@ -770,7 +790,9 @@ beamerouterthemeArguelles.sty
 beamerouterthemeBFH-sidebar.sty
 beamerouterthemeBFH.sty
 beamerouterthemeBerlinFU.sty
+beamerouterthemeCleanEasy.sty
 beamerouterthemeCuerna.sty
+beamerouterthemeDLRG.sty
 beamerouterthemeDetlevCM.sty
 beamerouterthemeNPBT_FOM.sty
 beamerouterthemeNPBT_FOM_ifes.sty
@@ -811,6 +833,7 @@ beamerswitch.cls
 beamertexpower.sty
 beamertheme-light.sty
 beamerthemeAachen.sty
+beamerthemeAlbi.sty
 beamerthemeAmurmaple.sty
 beamerthemeAnnArbor.sty
 beamerthemeAntibes.sty
@@ -823,8 +846,10 @@ beamerthemeBerlinFU.sty
 beamerthemeBoadilla.sty
 beamerthemeCambridgeUS.sty
 beamerthemeCelestia.sty
+beamerthemeCleanEasy.sty
 beamerthemeCopenhagen.sty
 beamerthemeCuerna.sty
+beamerthemeDLRG.sty
 beamerthemeDarmstadt.sty
 beamerthemeDetlevCM.sty
 beamerthemeDresden.sty
@@ -868,6 +893,8 @@ beamerthemeVerona.sty
 beamerthemeWarsaw.sty
 beamerthemeXiaoshan.sty
 beamerthemeZH.sty
+beamerthemeaes2.sty
+beamerthemeaeskwadraat.sty
 beamerthemebars.sty
 beamerthemeboxes.sty
 beamerthemecbernoulli.sty
@@ -897,6 +924,7 @@ beamerthemepureminimalistic.sty
 beamerthemesTeX.sty
 beamerthemeshadow.sty
 beamerthemesidebar.sty
+beamerthemespectrum.sty
 beamerthemesplit.sty
 beamerthemethubeamer.sty
 beamerthemetree.sty
@@ -1098,6 +1126,7 @@ bookmark.sty
 bookshelf.cls
 booktabs.sty
 boolexpr.sty
+bootstrapicons.sty
 bophook.sty
 bounddvi.sty
 boxdims.sty
@@ -1106,6 +1135,7 @@ boxedminipage2e.sty
 boxhandler.sty
 bpchem.sty
 br-lex.cls
+bracealign.sty
 bracketkey.sty
 braids.sty
 braille.sty
@@ -1122,6 +1152,7 @@ breton.sty
 brief.cls
 british.sty
 bropd.sty
+broydensolve.sty
 btxdockit.sty
 bubblesort.sty
 buck.sty
@@ -1290,6 +1321,7 @@ changes.sty
 chappg.sty
 chapterbib.sty
 chapterfolder.sty
+char2path.sty
 charter.sty
 chbibref.sty
 cheatsheet.cls
@@ -1364,8 +1396,10 @@ circuitikz-1.0.sty
 circuitikz-1.1.2.sty
 circuitikz-1.2.7.sty
 circuitikz-1.4.6.sty
+circuitikz-1.7.2.sty
 circuitikz.sty
 circularglyphs.sty
+cistercian.sty
 citation-style-language-bib.sty
 citation-style-language-cite.sty
 citation-style-language-compatible.sty
@@ -1376,6 +1410,7 @@ cite.sty
 citeall.sty
 citehack.sty
 citeref.sty
+citeright.sty
 cje.cls
 cje.sty
 cjenatbib.sty
@@ -1496,6 +1531,7 @@ comfortaa.sty
 comicneue.sty
 comma.sty
 commado.sty
+commalists-tools-l3.sty
 commalists-tools.sty
 commath.sty
 commedit.sty
@@ -1623,6 +1659,10 @@ curve2e.sty
 curves.sty
 curvesls.sty
 customdice.sty
+customenvs-exams.sty
+customenvs-icons.sty
+customenvs-macros.sty
+customenvs-tikzpictos.sty
 customenvs.sty
 cuted.sty
 cutwin.sty
@@ -1772,6 +1812,7 @@ dlfltxbmarkupbookkeys.sty
 dlfltxbmisc.sty
 dlfltxbtocconfig.sty
 dline-shipunov.sty
+dlrg.sty
 dmlb.sty
 dnaseq.sty
 doafter.sty
@@ -1901,6 +1942,7 @@ egpeirce.sty
 egplot.sty
 ehhline.sty
 eiad.sty
+eigo.sty
 einfart.cls
 ejpecp.cls
 ekaia.sty
@@ -1963,12 +2005,15 @@ enumerate.sty
 enumext.sty
 enumitem-zref.sty
 enumitem.sty
+enumsub.sty
 envbig.sty
+envelope-letter.sty
 enverb.sty
 environ.sty
 envlab.sty
 envmath.sty
 eolang.sty
+eoldef.sty
 eolgrab.sty
 epcqrcode.sty
 epic.sty
@@ -2037,6 +2082,7 @@ eskdtotal.sty
 eso-pic.sty
 esperanto.sty
 esrelation.sty
+essaykit.sty
 esstixbb.sty
 esstixcal.sty
 esstixfrak.sty
@@ -2158,6 +2204,7 @@ fancyhandout.cls
 fancyhdr.sty
 fancyheadings.sty
 fancylabel.sty
+fancymag.sty
 fancynum.sty
 fancypar.sty
 fancyqr.sty
@@ -2168,6 +2215,7 @@ fancytooltips.sty
 fancyvrb-ex.sty
 fancyvrb.sty
 fapapersize.sty
+farbe.sty
 farsical.sty
 farsifnt.sty
 fascicules.sty
@@ -2205,6 +2253,9 @@ ffslides.cls
 fge.sty
 fgruler.sty
 fhACtitlepage.sty
+fhjbook.cls
+fhjcommon.sty
+fhjpaper.cls
 fibnum.sty
 fiche.cls
 fifinddo.sty
@@ -2216,6 +2267,7 @@ figchild.sty
 figlatex.sty
 figput.sty
 figsize.sty
+figureversions.sty
 filecontents.sty
 filecontentsdef.sty
 filedate.sty
@@ -2315,6 +2367,7 @@ fnpos.sty
 fnspe.sty
 fnum.sty
 fnumprint.sty
+fodot.sty
 foekfont.sty
 foilhtml.sty
 foliono.sty
@@ -2323,6 +2376,14 @@ fontawesome.sty
 fontawesome5-generic-helper.sty
 fontawesome5-utex-helper.sty
 fontawesome5.sty
+fontawesome6-generic-helper.sty
+fontawesome6-utex-helper.sty
+fontawesome6.sty
+fontawesome7-generic-helper.sty
+fontawesome7-utex-helper.sty
+fontawesome7.sty
+fontawesomescaled.sty
+fontaxes-v1.sty
 fontaxes.sty
 fontbook.sty
 fontdoc.sty
@@ -2344,6 +2405,7 @@ fonttable.sty
 fontwrap.sty
 footbib.sty
 footmisc-2011-06-06.sty
+footmisc-2022-02-14.sty
 footmisc.sty
 footmisx.sty
 footnote.sty
@@ -2386,6 +2448,7 @@ fr-fancy.sty
 fr-longtable.sty
 fr-subfig.sty
 fr_rs.sty
+fragoli.sty
 frame.sty
 framed.sty
 francais.sty
@@ -2396,6 +2459,7 @@ french.sty
 frenchle.sty
 frenchmath.sty
 frenchpro.sty
+fretplot.sty
 frfonts.sty
 frimurer.sty
 frletter.cls
@@ -2513,6 +2577,7 @@ glossaries-2020-03-19.sty
 glossaries-2021-11-01.sty
 glossaries-2022-11-03.sty
 glossaries-2024-04-03.sty
+glossaries-2025-03-19.sty
 glossaries-accsupp-2020-03-19.sty
 glossaries-accsupp-2021-11-01.sty
 glossaries-accsupp.sty
@@ -2563,6 +2628,7 @@ glossary-longragged-2021-11-01.sty
 glossary-longragged.sty
 glossary-mcols-2020-03-19.sty
 glossary-mcols-2021-11-01.sty
+glossary-mcols-2025-03-19.sty
 glossary-mcols.sty
 glossary-super-2020-03-19.sty
 glossary-super-2021-11-01.sty
@@ -2575,6 +2641,7 @@ glossary-topic-2021-11-22.sty
 glossary-topic.sty
 glossary-tree-2020-03-19.sty
 glossary-tree-2021-11-01.sty
+glossary-tree-2025-03-19.sty
 glossary-tree.sty
 gmRCS.sty
 gmampulex.sty
@@ -2731,6 +2798,8 @@ hep-math.sty
 hep-paper.sty
 hep-plot.sty
 hep-reference.sty
+hep-revtex.sty
+hep-sissa.sty
 hep-text.sty
 hep-title.sty
 hep.sty
@@ -2780,6 +2849,7 @@ hhline.sty
 hhsubfigure.sty
 hhtensor.sty
 hideanswer.sty
+hideproofs.sty
 hieroglf.sty
 highlightlatex.sty
 highlightx.sty
@@ -2852,6 +2922,7 @@ humanist.sty
 huncial.sty
 hustthesis-doc.sty
 hustthesis.cls
+hustvisual.sty
 hvarabic.sty
 hvextern.sty
 hvfloat-fps.sty
@@ -2985,6 +3056,7 @@ interlinear.sty
 interlingua.sty
 interpreter.sty
 interval.sty
+intexgral.sty
 intopdf.sty
 inversepath.sty
 invoice-class.cls
@@ -3011,7 +3083,7 @@ isomath.sty
 isonums.sty
 isopt.sty
 isorot.sty
-isosafety.sty
+isosigns.sty
 isotope.sty
 isov2.cls
 isphysicalmath.sty
@@ -3069,6 +3141,7 @@ jsonparse.sty
 jspf.cls
 jsreport.cls
 jsverb.sty
+juliamono.sty
 jumplines.sty
 junicode.sty
 junicodevf.sty
@@ -3092,6 +3165,7 @@ kblocks.sty
 kdgcoursetext.cls
 kdgmasterthesis.cls
 kdpcover.cls
+keisennote.sty
 kerkis.sty
 kerntest.cls
 ketlayer.sty
@@ -3166,15 +3240,12 @@ kvmap.sty
 kvoptions-patch.sty
 kvoptions.sty
 kvsetkeys.sty
-l3benchmark.sty
 l3doc.cls
 l3draw.sty
 l3galley.sty
-l3graphics.sty
 l3keys2e.sty
-l3opacity.sty
 l3pdffield-testphase.sty
-l3str-format.sty
+l3pdffield.sty
 l3sys-query.sty
 l7xenc.sty
 labbook.cls
@@ -3211,9 +3282,12 @@ lastpagemodern.sty
 latex-lab-kernel-changes.sty
 latex-lab-testphase-bib.sty
 latex-lab-testphase-block.sty
+latex-lab-testphase-context.sty
 latex-lab-testphase-firstaid.sty
 latex-lab-testphase-float.sty
 latex-lab-testphase-graphic.sty
+latex-lab-testphase-l3doc.sty
+latex-lab-testphase-latest.sty
 latex-lab-testphase-marginpar.sty
 latex-lab-testphase-math.sty
 latex-lab-testphase-minipage.sty
@@ -3222,6 +3296,7 @@ latex-lab-testphase-new-or-2.sty
 latex-lab-testphase-sec.sty
 latex-lab-testphase-table.sty
 latex-lab-testphase-text.sty
+latex-lab-testphase-tikz.sty
 latex-lab-testphase-title.sty
 latex-lab-testphase-toc.sty
 latex2man.sty
@@ -3249,6 +3324,7 @@ leadsheet.cls
 leadsheets.sty
 leaflet.cls
 lebhart.cls
+lecturenotes.cls
 lecturer.sty
 lectures.cls
 lectureslides.sty
@@ -3260,6 +3336,7 @@ leftindex.sty
 legislation.cls
 leipzig.sty
 lengthconvert.sty
+leporello.cls
 leqno.sty
 lete-sans-math.sty
 letgut-banner.sty
@@ -3341,6 +3418,14 @@ lingmacros.sty
 linguex.sty
 linguho.sty
 linguisticspro.sty
+linguistix-base.sty
+linguistix-fixpex.sty
+linguistix-fonts.sty
+linguistix-ipa.sty
+linguistix-logos.sty
+linguistix-nfss.sty
+linguistix.sty
+linkedthm.sty
 linop.sty
 linsys.sty
 lion-msc.cls
@@ -3372,8 +3457,10 @@ litebook.cls
 litesolution.cls
 litetable.sty
 liturg.sty
+liturgy-cw.sty
 llncs.cls
 llncsconf.sty
+lltjcore-241201.sty
 lltjcore.sty
 lltjdefs.sty
 lltjext.sty
@@ -3403,6 +3490,7 @@ locant.sty
 logbox.sty
 logicproof.sty
 logicpuzzle.sty
+logictools.sty
 logix.sty
 logoetalab.sty
 logpap.sty
@@ -3416,6 +3504,7 @@ longmath.sty
 longnamefilelist.sty
 longtable-2020-01-07.sty
 longtable.sty
+longtwocolumn.sty
 loops.sty
 lowcycle.sty
 lparse.sty
@@ -3470,6 +3559,7 @@ ltugboat.sty
 ltugcomn.sty
 ltugproc.cls
 ltugproc.sty
+ltx-talk.cls
 ltxcmds.sty
 ltxdoc.cls
 ltxdocext.sty
@@ -3494,6 +3584,10 @@ ltxtools.sty
 ltxutil.sty
 lua-check-hyphen.sty
 lua-placeholders.sty
+lua-regression.sty
+lua-tikz3dtools-commands.sty
+lua-tikz3dtools-keys.sty
+lua-tikz3dtools.sty
 lua-typo-2021-04-18.sty
 lua-typo-2023-03-08.sty
 lua-typo.sty
@@ -3523,13 +3617,8 @@ lualinalg.sty
 luamathalign.sty
 luamaths.sty
 luamesh.sty
-luamml-demo.sty
 luamml-patches-amsmath.sty
-luamml-patches-amstext.sty
 luamml-patches-kernel.sty
-luamml-patches-lab-math.sty
-luamml-patches-mathtools.sty
-luamml-pdf-demo.sty
 luamml-pdf.sty
 luamml.sty
 luamodulartables.sty
@@ -3574,6 +3663,8 @@ luatodonotes.sty
 luatruthtable.sty
 luavlna.sty
 luaxml.sty
+lucide-icons.sty
+luciole-math.sty
 lutabulartools.sty
 luwiantype.sty
 lwarp-2in1.sty
@@ -3990,6 +4081,7 @@ lwarp-pxeveryshi.sty
 lwarp-pxfonts.sty
 lwarp-pxftnright.sty
 lwarp-pxjahyper.sty
+lwarp-pythontex.sty
 lwarp-quotchap.sty
 lwarp-quoting.sty
 lwarp-ragged2e.sty
@@ -4184,6 +4276,7 @@ magyar.sty
 mahjong.sty
 mailing.sty
 mailmerge.sty
+maine-thesis.cls
 makebarcode.sty
 makebase.sty
 makebox.sty
@@ -4342,7 +4435,6 @@ mi-solns.sty
 miama.sty
 microtype-show.sty
 microtype.sty
-midfloat.sty
 midpage.sty
 miller.sty
 milog.cls
@@ -4451,6 +4543,7 @@ modref.sty
 modroman.sty
 modular.sty
 modulus.sty
+mohe-book.cls
 mongolian.sty
 monofill.sty
 montserrat.sty
@@ -4482,6 +4575,7 @@ mtxlatex.sty
 mucproc.cls
 mugsthesis.cls
 muling.cls
+multi-sudoku.sty
 multiaudience.sty
 multibbl.sty
 multibib.sty
@@ -4503,6 +4597,7 @@ multilang-tags.sty
 multilang.sty
 multimedia.sty
 multimediasymbols.sty
+multinotes.sty
 multiobjective.sty
 multiple-choice.sty
 multiply.sty
@@ -4688,6 +4783,7 @@ noto-serif.sty
 noto.sty
 notoccite.sty
 notomath.sty
+novabeamer.sty
 novel-CalculateLayout.sty
 novel-ChapterScene.sty
 novel-DropCap.sty
@@ -4787,15 +4883,19 @@ omgtudoc-asoiu.cls
 onedash.sty
 onedown.sty
 onepagem.sty
+onepgnote.cls
 onlyamsmath.sty
 onrannual.cls
 opcit.sty
+open-everyday-symbols.sty
 openbib.sty
 opencolor.sty
+openmoji.sty
 opensans.sty
 oplotsymbl.sty
 opteng.sty
 optidef.sty
+optikz.sty
 optional.sty
 options.sty
 optparams.sty
@@ -4809,6 +4909,7 @@ otf.sty
 othello.sty
 othelloboard.sty
 otibet.sty
+ou-tma.sty
 oubraces.sty
 oup-authoring-template.cls
 outerhbox.sty
@@ -4873,6 +4974,7 @@ pascaltriangle.sty
 passopt.sty
 patchcmd.sty
 path.sty
+pats-resume.cls
 pauldoc.sty
 pawpict.sty
 pax.sty
@@ -4905,6 +5007,7 @@ pdflscape-nometadata.sty
 pdflscape.sty
 pdfmanagement-firstaid.sty
 pdfmanagement-testphase.sty
+pdfmanagement.sty
 pdfmarginpar.sty
 pdfnotiz.sty
 pdfoverlay.sty
@@ -4941,6 +5044,14 @@ pfltrace.sty
 pfnote.sty
 pgf-PeriodicTable.sty
 pgf-filehook.sty
+pgf-go-coordinate-parser.sty
+pgf-go-goban.sty
+pgf-go-marks.sty
+pgf-go-players.sty
+pgf-go-profiles.sty
+pgf-go-remember.sty
+pgf-go-stones.sty
+pgf-go.sty
 pgf-interference.sty
 pgf-pie.sty
 pgf-soroban.sty
@@ -5200,6 +5311,7 @@ pronunciation.sty
 proof-at-the-end.sty
 proof.sty
 proofread.sty
+prooftrees-debug.sty
 prooftrees.sty
 properties.sty
 proposal.cls
@@ -5383,6 +5495,7 @@ qpxmath.sty
 qqru-shipunov.sty
 qrbill.sty
 qrcode.sty
+qrcodetikz.sty
 qsharp.sty
 qstest.sty
 qswiss.sty
@@ -5391,7 +5504,9 @@ qtimes.sty
 qtree.sty
 qtxmath.sty
 quantikz.sty
+quantum-chemistry-bonn.sty
 quantumarticle.cls
+quantumcubemodel.sty
 quantumview.cls
 quattrocento.sty
 quickreaction.sty
@@ -5411,16 +5526,19 @@ quran-es.sty
 quran-id.sty
 quran-ur.sty
 quran.sty
+qworld.sty
 qyxf-book.cls
 qzapfcha.sty
 r_und_s.sty
 ragged2e.sty
+rainbowbrackets.sty
 raleway-type1-autoinst.sty
 raleway.sty
 ran-toks.sty
 ran_toks.sty
 randbild.sty
 randexam.cls
+randintlist-l3.sty
 randintlist.sty
 randomlist.sty
 randomwalk.sty
@@ -5677,6 +5795,7 @@ se2colors.sty
 se2fonts.sty
 se2packages.sty
 se2thesis.cls
+seatingchart.sty
 secdot.sty
 secnum.sty
 section.sty
@@ -5972,6 +6091,7 @@ srctex.sty
 srdp-mathematik.sty
 srdp-tables.sty
 sseq.sty
+sshrc-insight-2024-10-12.cls
 sshrc-insight.cls
 sslides.cls
 stabular.sty
@@ -6077,6 +6197,7 @@ svrsymbols.sty
 swedish.sty
 swfigure.sty
 swimgraf.sty
+switch.sty
 swpvntex.sty
 swrule.sty
 swruler.sty
@@ -6094,6 +6215,8 @@ syntrace.sty
 synttree.sty
 syriac.sty
 systeme.sty
+sysuthesis.cls
+sysuvisual.sty
 t-angles.sty
 t1enc.sty
 t4phonet.sty
@@ -6102,6 +6225,7 @@ table-fct.sty
 tableau.sty
 tablefootnote.sty
 tableof.sty
+tablericons.sty
 tablists.sty
 tablor-xetex.sty
 tablor.sty
@@ -6111,12 +6235,15 @@ tabriz-thesis.cls
 tabstackengine.sty
 tabto.sty
 tabu.sty
+tabular2.sty
 tabularborder.sty
 tabularcalc.sty
 tabularew.sty
 tabularht.sty
 tabularkv.sty
 tabularray-2021.sty
+tabularray-2024.sty
+tabularray-abnt-2025A.sty
 tabularray-abnt.sty
 tabularray.sty
 tabularx.sty
@@ -6134,6 +6261,8 @@ tagpdf-mc-code-lua.sty
 tagpdf.sty
 tagpdfdocu-patches.sty
 talk.cls
+talkthemespectrum.sty
+talkthemetcolorbox.sty
 tameflts.sty
 tango.cls
 tangocolors.sty
@@ -6166,6 +6295,7 @@ temporal-logic.sty
 tengwarscript.sty
 tensind.sty
 tensor.sty
+tensormatrix.sty
 termcal-de.sty
 termcal.sty
 termes-otf.sty
@@ -6277,6 +6407,7 @@ thumby.sty
 thuthesis.cls
 ticket.sty
 ticollege.sty
+tictactoe.sty
 tidyres.sty
 tiet-question-paper.cls
 tikz-3dplot.sty
@@ -6285,6 +6416,7 @@ tikz-among-us-watermark-eso-pic.sty
 tikz-among-us.sty
 tikz-bagua.sty
 tikz-cd.sty
+tikz-cookingsymbols.sty
 tikz-decofonts.sty
 tikz-dependency.sty
 tikz-dimline.sty
@@ -6303,6 +6435,7 @@ tikz-page.sty
 tikz-palattice.sty
 tikz-qtree-compat.sty
 tikz-qtree.sty
+tikz-shields.sty
 tikz-timing-advnodes.sty
 tikz-timing-arrows.sty
 tikz-timing-beamer.sty
@@ -6322,6 +6455,7 @@ tikz.sty
 tikz2d-fr.sty
 tikz3d-fr.sty
 tikzPackets.sty
+tikzbrickfigurines.sty
 tikzbricks.sty
 tikzcalendarnotes.sty
 tikzcodeblocks.sty
@@ -6333,6 +6467,7 @@ tikzfill.hexagon.sty
 tikzfill.image.sty
 tikzfill.rhombus.sty
 tikzfill.sty
+tikzfxgraph.sty
 tikzinclude.sty
 tikzinput.sty
 tikzlings-addons.sty
@@ -6345,6 +6480,7 @@ tikzlings-bugs.sty
 tikzlings-cats.sty
 tikzlings-chickens.sty
 tikzlings-coatis.sty
+tikzlings-dogs.sty
 tikzlings-elephants.sty
 tikzlings-hippos.sty
 tikzlings-koalas.sty
@@ -6454,6 +6590,7 @@ todonotes.sty
 tokcycle.sty
 tokenizer.sty
 toklist.sty
+tokmap.sty
 tone.sty
 tonevalue.sty
 toolbox.sty
@@ -6482,6 +6619,7 @@ trace.sty
 tracefnt.sty
 tracklang-scripts.sty
 tracklang.sty
+traffic-light-protocol.sty
 trajan.sty
 tram.sty
 tramlines.sty
@@ -6553,6 +6691,7 @@ tutodoc-en.loc.cls
 tutodoc-es.loc.cls
 tutodoc-fr.loc.cls
 tutodoc.cls
+tuzuk.cls
 tvz-code.sty
 tvz-hax.sty
 tvz-user.sty
@@ -6638,6 +6777,7 @@ ujreport.cls
 ukbill.cls
 ukraineb.sty
 ulem.sty
+ullrcorners.sty
 ulqda.sty
 ulthese.cls
 umich-thesis.cls
@@ -6664,6 +6804,7 @@ unicode-math-input.sty
 unicode-math-luatex.sty
 unicode-math-xetex.sty
 unicode-math.sty
+unicode-persiancal.sty
 unicode-persianmath.sty
 unicode.sty
 unicodefonttable.sty
@@ -6784,6 +6925,7 @@ vgrid.sty
 vhistory.sty
 vietnam.sty
 viking.sty
+visualtoks.sty
 vmargin.sty
 vntex.sty
 volumes.sty
@@ -6877,7 +7019,6 @@ xellipsis.sty
 xepersian-hm.sty
 xepersian-magazine.cls
 xepersian-multiplechoice.sty
-xepersian-persiancal.sty
 xepersian.sty
 xesearch.sty
 xespotcolor.sty
@@ -6956,6 +7097,7 @@ xsavebox.sty
 xsim-manual.cls
 xsim.sty
 xsimverb.sty
+xsipa.sty
 xskak-keys.sty
 xskak-nagdef.sty
 xskak.sty

@@ -7,15 +7,15 @@
     ],
     "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/sections/sections/p3.tex",
     "labels": [
-        "code:p34",
+        "code:p36",
         "code:p37",
-        "code:p32",
         "code:p33",
-        "code:p31",
         "code:p35",
-        "code:p36"
+        "code:p31",
+        "code:p34",
+        "code:p32"
     ],
-    "modified": "Fri Jul 25 18:14:26 2025",
+    "modified": "Tue Sep 16 02:44:47 2025",
     "packages": [
     ],
     "refs": [
@@ -34,6 +34,10 @@
     "usercommands": [
         [
             "",
+            "\\eta_1"
+        ],
+        [
+            "",
             "\\sigma_{11}"
         ],
         [
@@ -43,10 +47,6 @@
         [
             "",
             "\\eta_2"
-        ],
-        [
-            "",
-            "\\eta_1"
         ]
     ]
 }

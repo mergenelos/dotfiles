@@ -1,7 +1,7 @@
 {
     "InternalPDFViewer": {
         "Embedded": true,
-        "File": "../../Github/homeworks/Adaptive control/project/report/main.pdf"
+        "File": "../../Github/mastersThesis/controlEngineering/proposal/document.pdf"
     },
     "Session": {
         "Bookmarks": [
@@ -12,64 +12,72 @@
                 "text": "document.tex\n"
             }
         ],
-        "CurrentFile": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p4.tex",
+        "CurrentFile": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepageENG.tex",
         "FileVersion": 1,
         "Files": [
             {
-                "Col": 0,
+                "Col": 9,
                 "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/main.tex",
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/document.tex",
                 "FirstLine": 0,
                 "FoldedLines": "",
-                "Line": 0
+                "Line": 5
             },
             {
-                "Col": 0,
+                "Col": 88,
                 "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/part1.tex",
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/suggestedMethod.tex",
                 "FirstLine": 0,
                 "FoldedLines": "",
-                "Line": 0
+                "Line": 48
             },
             {
-                "Col": 0,
+                "Col": 19,
                 "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p1.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 0
-            },
-            {
-                "Col": 0,
-                "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p2.tex",
-                "FirstLine": 2,
-                "FoldedLines": "",
-                "Line": 0
-            },
-            {
-                "Col": 102,
-                "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p3.tex",
-                "FirstLine": 67,
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/glossary.tex",
+                "FirstLine": 45,
                 "FoldedLines": "",
                 "Line": 63
             },
             {
-                "Col": 17,
+                "Col": 10,
                 "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p4.tex",
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/preferences.tex",
                 "FirstLine": 0,
                 "FoldedLines": "",
-                "Line": 6
+                "Line": 18
             },
             {
-                "Col": 0,
+                "Col": 15,
                 "EditorGroup": 0,
-                "FileName": "../../Github/homeworks/Adaptive control/project/report/sections/sections/p5.tex",
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/introduction.tex",
+                "FirstLine": 85,
+                "FoldedLines": "",
+                "Line": 9
+            },
+            {
+                "Col": 452,
+                "EditorGroup": 0,
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/previousWorks.tex",
                 "FirstLine": 0,
                 "FoldedLines": "",
-                "Line": 0
+                "Line": 77
+            },
+            {
+                "Col": 10,
+                "EditorGroup": 0,
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepageENG.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 12
+            },
+            {
+                "Col": 10,
+                "EditorGroup": 0,
+                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepage.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 12
             }
         ],
         "MasterFile": "",

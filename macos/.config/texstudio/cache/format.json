@@ -8,7 +8,7 @@
     "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/format.tex",
     "labels": [
     ],
-    "modified": "Thu Jul 17 04:17:17 2025",
+    "modified": "Tue Sep 16 02:44:47 2025",
     "packages": [
     ],
     "refs": [
@@ -16,6 +16,10 @@
     "toc": [
     ],
     "usercommands": [
+        [
+            "\\theFancyVerbLine",
+            "\\theFancyVerbLine"
+        ],
         [
             "problem",
             "\\end{problem}"
@@ -27,10 +31,6 @@
         [
             "",
             "%color%bg"
-        ],
-        [
-            "\\theFancyVerbLine",
-            "\\theFancyVerbLine"
         ],
         [
             "code",

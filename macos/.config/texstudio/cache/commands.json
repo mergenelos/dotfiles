@@ -8,7 +8,7 @@
     "filename": "/Users/mergenelos/Github/homeworks/Adaptive control/project/report/commands.tex",
     "labels": [
     ],
-    "modified": "Thu Jul 17 04:17:17 2025",
+    "modified": "Tue Sep 16 02:44:47 2025",
     "packages": [
     ],
     "refs": [
@@ -17,40 +17,28 @@
     ],
     "usercommands": [
         [
-            "\\Ham",
-            "\\Ham"
+            "\\Rint",
+            "\\Rint{}{}{}{}"
         ],
         [
-            "\\riccitensor",
-            "\\riccitensor{}{}{}{}{}"
-        ],
-        [
-            "\\transpose",
-            "\\transpose{}"
-        ],
-        [
-            "\\rint",
-            "\\rint{}{}"
+            "\\covariantriemanncurvature",
+            "\\covariantriemanncurvature{}{}{}{}{}"
         ],
         [
             "\\bigcdot@@",
             "\\bigcdot@@{}{}"
         ],
         [
-            "\\Rint",
-            "\\Rint{}{}{}{}"
+            "\\rint",
+            "\\rint{}{}"
         ],
         [
             "\\riemanncurvature",
             "\\riemanncurvature{}{}{}{}{}"
         ],
         [
-            "\\Int",
-            "\\Int"
-        ],
-        [
-            "\\bigcdot",
-            "\\bigcdot"
+            "\\im",
+            "\\im"
         ],
         [
             "\\eu",
@@ -61,20 +49,32 @@
             "\\christoffelsecond{}{}{}{}"
         ],
         [
-            "\\im",
-            "\\im"
+            "\\bigcdot",
+            "\\bigcdot"
+        ],
+        [
+            "\\transpose",
+            "\\transpose{}"
+        ],
+        [
+            "\\riccitensor",
+            "\\riccitensor{}{}{}{}{}"
         ],
         [
             "\\grado",
             "\\grado"
         ],
         [
-            "\\Tr",
-            "\\Tr"
+            "\\Ham",
+            "\\Ham"
         ],
         [
-            "\\covariantriemanncurvature",
-            "\\covariantriemanncurvature{}{}{}{}{}"
+            "\\Int",
+            "\\Int"
+        ],
+        [
+            "\\Tr",
+            "\\Tr"
         ]
     ]
 }

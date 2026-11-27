@@ -116,3 +116,4 @@ function minicondaInit()
 {
   eval "$(conda "shell.$(basename "${SHELL}")" hook)"
 }
+export PATH="$HOME/.local/bin:$PATH"

@@ -1,0 +1,45 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+        "/Users/mergenelos/Downloads/chapter3.tex",
+        "/Users/mergenelos/Downloads/dicfa2en.tex",
+        "/Users/mergenelos/Downloads/fa-title.tex",
+        "/Users/mergenelos/Downloads/dicen2fa.tex",
+        "/Users/mergenelos/Downloads/appendix1.tex",
+        "/Users/mergenelos/Downloads/references.tex",
+        "/Users/mergenelos/Downloads/chapter2.tex",
+        "/Users/mergenelos/Downloads/en-title.tex",
+        "/Users/mergenelos/Downloads/chapter1.tex"
+    ],
+    "filename": "/Users/mergenelos/Downloads/tabriz-thesis.tex",
+    "labels": [
+        "LastPage"
+    ],
+    "modified": "Thu Oct 1 17:27:36 2026",
+    "packages": [
+        "#xepersian",
+        "msc#tabriz-thesis"
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "-1#fa-title#31",
+        "-1#chapter1#36",
+        "-1#chapter2#37",
+        "-1#chapter3#38",
+        "-1#appendix1#40",
+        "-1#references#41",
+        "-1#dicfa2en#43",
+        "-1#dicen2fa#44",
+        "-1#en-title#46"
+    ],
+    "usercommands": [
+        [
+            "\\nastaliq",
+            "\\nastaliq"
+        ]
+    ]
+}

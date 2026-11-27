@@ -2,60 +2,224 @@
     "bibitems": [
     ],
     "bibtexfiles": [
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/mybib.bib#mybib"
     ],
     "childdocs": [
-        "/Users/mergenelos/Downloads/thesis-template-master-main/styles/common.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/info.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/title.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/abstract-eng.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/literature.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/title-eng.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/bibs/bibs.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/acknowledge.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/declaration.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/conclusions.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/styles/custom.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/preliminaries.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/results.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/besmellah.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/template/signatures.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/abstract.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/appendix.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/chapters/introduction.tex",
-        "/Users/mergenelos/Downloads/thesis-template-master-main/front/dictionary.tex"
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chapter5/chapter5.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chekideFarsi.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chekideEnglish.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/pishgoftar.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/onvanFarsi.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/namnameh.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chapter3/chapter3.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/ntaij.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chapter2/chapter2.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/taghdim.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/peyvast.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/sepasgozari.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/onvanEnglish.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/vajenameh.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chapter1/chapter1.tex",
+        "/Users/mergenelos/Downloads/archive (6)/Persian Style/chapters/chapter4/chapter4.tex"
     ],
-    "filename": "/Users/mergenelos/Downloads/thesis-template-master-main/thesis.tex",
+    "filename": "/Users/mergenelos/Downloads/archive (6)/Persian Style/Thesis.tex",
     "labels": [
     ],
-    "modified": "Sun May 5 22:04:57 2024",
+    "modified": "Thu Oct 1 23:31:42 2026",
     "packages": [
-        "oneside,a4paper,12pt#class-book",
-        "oneside,a4paper,12pt#latex-document",
-        "oneside,a4paper,12pt#tex"
+        "a4paper,12pt,oneside#xepersian-thesis",
+        "#lastpage",
+        "#amsfonts",
+        "#amsmath",
+        "#amssymb",
+        "#amsthm",
+        "#subfigure",
+        "top=30mm, bottom=35mm, left=25mm, right=30mm#geometry",
+        "#graphicx",
+        "#tcolorbox",
+        "#fancybox",
+        "#fancyhdr",
+        "#natbib",
+        "linktocpage=true,colorlinks,citecolor=blue,pagebackref=true#hyperref",
+        "linktocpage=true,colorlinks,citecolor=blue,pagebackref=true#nameref",
+        "#tocbibind",
+        "#booktabs",
+        "#xepersian",
+        "all#xy",
+        "#bm"
     ],
     "refs": [
     ],
     "toc": [
-        "-1#styles/common.tex#14",
-        "-1#styles/custom.tex#15",
-        "-1#front/info#22",
-        "-1#front/template/title#25",
-        "-1#front/template/besmellah.tex#26",
-        "-1#front/template/signatures#28",
-        "-1#front/template/declaration#29",
-        "-1#front/acknowledge#34",
-        "-1#front/abstract#35",
-        "-1#chapters/introduction#49",
-        "-1#chapters/preliminaries#50",
-        "-1#chapters/literature#51",
-        "-1#chapters/results#52",
-        "-1#chapters/conclusions#53",
-        "-1#bibs/bibs#58",
-        "-1#front/dictionary#59",
-        "-1#chapters/appendix#65",
-        "-1#front/abstract-eng#73",
-        "-1#front/template/title-eng#74"
+        "-1#chapters/onvanFarsi#147",
+        "-1#chapters/taghdim#160",
+        "-1#chapters/sepasgozari#162",
+        "-1#chapters/chekideFarsi#164",
+        "-1#chapters/pishgoftar#181",
+        "-1#chapters/chapter1/chapter1#188",
+        "-1#chapters/chapter2/chapter2#189",
+        "-1#chapters/chapter3/chapter3#190",
+        "-1#chapters/chapter4/chapter4#191",
+        "-1#chapters/chapter5/chapter5#192",
+        "-1#chapters/ntaij#193",
+        "-1#chapters/peyvast#194",
+        "-1#chapters/vajenameh#195",
+        "-1#chapters/namnameh#196",
+        "-1#chapters/chekideEnglish#208",
+        "-1#chapters/onvanEnglish#210"
     ],
     "usercommands": [
+        [
+            "axiom",
+            "\\end{axiom}"
+        ],
+        [
+            "axiom",
+            "\\begin{axiom}"
+        ],
+        [
+            "\\footrulewidth",
+            "\\footrulewidth"
+        ],
+        [
+            "\\persiangloss",
+            "\\persiangloss{}{}"
+        ],
+        [
+            "result",
+            "\\end{result}"
+        ],
+        [
+            "result",
+            "\\begin{result}"
+        ],
+        [
+            "\\sectionmark",
+            "\\sectionmark{}"
+        ],
+        [
+            "example",
+            "\\end{example}"
+        ],
+        [
+            "example",
+            "\\begin{example}"
+        ],
+        [
+            "Hall",
+            "\\end{Hall}"
+        ],
+        [
+            "Hall",
+            "\\begin{Hall}"
+        ],
+        [
+            "lemma",
+            "\\end{lemma}"
+        ],
+        [
+            "lemma",
+            "\\begin{lemma}"
+        ],
+        [
+            "theorem",
+            "\\end{theorem}"
+        ],
+        [
+            "theorem",
+            "\\begin{theorem}"
+        ],
+        [
+            "Ahad",
+            "\\end{Ahad}"
+        ],
+        [
+            "Ahad",
+            "\\begin{Ahad}"
+        ],
+        [
+            "fminipage",
+            "\\end{fminipage}"
+        ],
+        [
+            "fminipage",
+            "\\begin{fminipage}"
+        ],
+        [
+            "fminipage",
+            "\\begin{fminipage}"
+        ],
+        [
+            "fminipage",
+            "\\end{fminipage}"
+        ],
+        [
+            "\\arraystretch",
+            "\\arraystretch"
+        ],
+        [
+            "pro",
+            "\\end{pro}"
+        ],
+        [
+            "pro",
+            "\\begin{pro}"
+        ],
+        [
+            "cor",
+            "\\end{cor}"
+        ],
+        [
+            "cor",
+            "\\begin{cor}"
+        ],
+        [
+            "definition",
+            "\\end{definition}"
+        ],
+        [
+            "definition",
+            "\\begin{definition}"
+        ],
+        [
+            "\\endproof",
+            "\\endproof"
+        ],
+        [
+            "\\englishgloss",
+            "\\englishgloss{}{}"
+        ],
+        [
+            "\\headrulewidth",
+            "\\headrulewidth"
+        ],
+        [
+            "\\proofname",
+            "\\proofname"
+        ],
+        [
+            "\\contentsname",
+            "\\contentsname"
+        ],
+        [
+            "\\chaptermark",
+            "\\chaptermark{}"
+        ],
+        [
+            "remark",
+            "\\end{remark}"
+        ],
+        [
+            "remark",
+            "\\begin{remark}"
+        ],
+        [
+            "\\bibname",
+            "\\bibname"
+        ],
+        [
+            "\\gloss",
+            "\\gloss{}{}"
+        ]
     ]
 }

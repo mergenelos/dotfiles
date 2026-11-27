@@ -1,7 +1,7 @@
 {
     "InternalPDFViewer": {
-        "Embedded": true,
-        "File": "../../Github/mastersThesis/controlEngineering/proposal/document.pdf"
+        "Embedded": false,
+        "File": ""
     },
     "Session": {
         "Bookmarks": [
@@ -12,72 +12,32 @@
                 "text": "document.tex\n"
             }
         ],
-        "CurrentFile": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepageENG.tex",
+        "CurrentFile": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex",
         "FileVersion": 1,
         "Files": [
             {
-                "Col": 9,
+                "Col": 13,
                 "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/document.tex",
+                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/main.tex",
+                "FirstLine": 9,
+                "FoldedLines": "",
+                "Line": 24
+            },
+            {
+                "Col": 20,
+                "EditorGroup": 0,
+                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex",
                 "FirstLine": 0,
                 "FoldedLines": "",
-                "Line": 5
+                "Line": 165
             },
             {
-                "Col": 88,
+                "Col": 0,
                 "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/suggestedMethod.tex",
-                "FirstLine": 0,
+                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter4.tex",
+                "FirstLine": 12,
                 "FoldedLines": "",
-                "Line": 48
-            },
-            {
-                "Col": 19,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/glossary.tex",
-                "FirstLine": 45,
-                "FoldedLines": "",
-                "Line": 63
-            },
-            {
-                "Col": 10,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/preferences.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 18
-            },
-            {
-                "Col": 15,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/introduction.tex",
-                "FirstLine": 85,
-                "FoldedLines": "",
-                "Line": 9
-            },
-            {
-                "Col": 452,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/previousWorks.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 77
-            },
-            {
-                "Col": 10,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepageENG.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 12
-            },
-            {
-                "Col": 10,
-                "EditorGroup": 0,
-                "FileName": "../../Github/mastersThesis/controlEngineering/proposal/sections/titlepage.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 12
+                "Line": 24
             }
         ],
         "MasterFile": "",

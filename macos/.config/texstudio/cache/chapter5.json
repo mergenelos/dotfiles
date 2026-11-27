@@ -1,0 +1,30 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter5.tex",
+    "labels": [
+        "chap:conclusion"
+    ],
+    "modified": "Fri Nov 6 04:26:53 2026",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+        "1#بحث و نتیجه‌گیری#1",
+        "2#جمع‌بندی#4",
+        "2#نوآوری#22",
+        "2#محدودیت‌ها#36",
+        "2#کارهای آتی#52"
+    ],
+    "usercommands": [
+        [
+            "",
+            "\\mathrm{g}"
+        ]
+    ]
+}

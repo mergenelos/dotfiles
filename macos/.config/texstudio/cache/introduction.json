@@ -5,30 +5,17 @@
     ],
     "childdocs": [
     ],
-    "filename": "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/introduction.tex",
+    "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/sections/introduction.tex",
     "labels": [
         "fig:dig1",
         "fig:compare"
     ],
-    "modified": "Sat Sep 27 01:45:00 2025",
+    "modified": "Thu Oct 1 18:13:51 2026",
     "packages": [
     ],
     "refs": [
-        "RigidRobots",
-        "SoftRobots",
-        "SCRAMS",
-        "Untethered",
         "fig:compare",
-        "AssistiveRobotics",
-        "Biomorphic",
-        "Wearables",
-        "SwarmRobotics",
-        "Discretized",
-        "ElasticDeformation",
-        "fig:compare",
-        "Inertia",
-        "Unstructured",
-        "Tendons"
+        "fig:compare"
     ],
     "toc": [
         "2#مقدمه#0"

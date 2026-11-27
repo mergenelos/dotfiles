@@ -5,13 +5,10 @@
     ],
     "childdocs": [
     ],
-    "filename": "/Users/mergenelos/Github/mastersThesis/controlEngineering/proposal/sections/glossary.tex",
+    "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/sections/glossary.tex",
     "labels": [
-        "SCRAMS",
-        "FEM",
-        "PCC"
     ],
-    "modified": "Sat Sep 27 01:58:17 2025",
+    "modified": "Thu Oct 1 18:13:51 2026",
     "packages": [
     ],
     "refs": [
@@ -19,5 +16,17 @@
     "toc": [
     ],
     "usercommands": [
+        [
+            "",
+            "%gls-label%PCC"
+        ],
+        [
+            "",
+            "%gls-label%SCRAMS"
+        ],
+        [
+            "",
+            "%gls-label%FEM"
+        ]
     ]
 }

@@ -1,0 +1,32 @@
+{
+    "bibitems": [
+    ],
+    "bibtexfiles": [
+    ],
+    "childdocs": [
+    ],
+    "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/acronyms.tex",
+    "labels": [
+    ],
+    "modified": "Fri Nov 6 04:26:53 2026",
+    "packages": [
+    ],
+    "refs": [
+    ],
+    "toc": [
+    ],
+    "usercommands": [
+        [
+            "",
+            "%gls-label%PCC"
+        ],
+        [
+            "",
+            "%gls-label%FEM"
+        ],
+        [
+            "",
+            "%gls-label%SCRAMS"
+        ]
+    ]
+}

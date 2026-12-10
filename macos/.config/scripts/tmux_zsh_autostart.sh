@@ -1,5 +1,5 @@
 # Start the tmux session if not alraedy in the tmux session
-if [[ ! -n $TMUX ]]; then
+if [[ ! -n $TMUX ]] && [[ -z "$VSCODE_INJECTION" && -z "$INTELLIJ_ENVIRONMENT_READER" && "$TERM_PROGRAM" != "vscode" ]]; then
   # Get the session IDs
   session_ids="$(tmux list-sessions)"
 

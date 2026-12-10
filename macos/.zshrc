@@ -117,3 +117,8 @@ function minicondaInit()
   eval "$(conda "shell.$(basename "${SHELL}")" hook)"
 }
 export PATH="$HOME/.local/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/mergenelos/.lmstudio/bin"
+# End of LM Studio CLI section
+

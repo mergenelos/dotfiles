@@ -1,4 +1,4 @@
-sh ~/.config/scripts/tmux_zsh_autostart.sh
+#sh ~/.config/scripts/tmux_zsh_autostart.sh
 
 export HOMEBREW_NO_AUTO_UPDATE=1
 

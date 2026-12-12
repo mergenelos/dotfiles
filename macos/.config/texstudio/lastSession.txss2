@@ -12,32 +12,16 @@
                 "text": "document.tex\n"
             }
         ],
-        "CurrentFile": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex",
+        "CurrentFile": "../../GitHub/mastersThesis/controlEngineering/thesis/main.tex",
         "FileVersion": 1,
         "Files": [
             {
-                "Col": 13,
+                "Col": 16,
                 "EditorGroup": 0,
                 "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/main.tex",
-                "FirstLine": 9,
+                "FirstLine": 83,
                 "FoldedLines": "",
-                "Line": 24
-            },
-            {
-                "Col": 20,
-                "EditorGroup": 0,
-                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex",
-                "FirstLine": 0,
-                "FoldedLines": "",
-                "Line": 165
-            },
-            {
-                "Col": 0,
-                "EditorGroup": 0,
-                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/tex/chapter4.tex",
-                "FirstLine": 12,
-                "FoldedLines": "",
-                "Line": 24
+                "Line": 94
             }
         ],
         "MasterFile": "",

@@ -5,47 +5,55 @@
         "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/mybib.bib#./tex/mybib"
     ],
     "childdocs": [
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/glossaries-settings.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/words.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/acronyms.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter2.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter1.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/faTitle.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter4.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/commands.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter5.tex",
         "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/enTitle.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/acronyms.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter5.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/commands.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/words.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter2.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex",
         "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/thesis_preamble.tex",
-        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter3.tex"
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter1.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/glossaries-settings.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/faTitle.tex",
+        "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/chapter4.tex"
     ],
     "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/main.tex",
     "labels": [
         "LastPage"
     ],
-    "modified": "Thu Dec 10 18:53:47 2026",
+    "modified": "Sun Dec 13 12:27:10 2026",
     "packages": [
-        " twoside % ,openany,msc ,irfonts % ,draft#./tex/tehran-thesis"
+        " twoside % ,openany,msc ,irfonts % ,draft#tehran-thesis"
     ],
     "refs": [
     ],
     "toc": [
-        "-1#./tex/commands#27",
-        "-1#./tex/faTitle#30",
-        "-1#./tex/enTitle#32",
-        "-1#./tex/glossaries-settings#35",
-        "-1#./tex/words#36",
-        "-1#./tex/acronyms#37",
-        "-1#./tex/thesis_preamble#42",
-        "-1#./tex/chapter1#47",
-        "-1#./tex/chapter2#48",
-        "-1#./tex/chapter3#49",
-        "-1#./tex/chapter4#50",
-        "-1#./tex/chapter5#51"
+        "-1#./tex/commands#30",
+        "-1#./tex/faTitle#33",
+        "-1#./tex/enTitle#35",
+        "-1#./tex/glossaries-settings#38",
+        "-1#./tex/words#39",
+        "-1#./tex/acronyms#40",
+        "-1#./tex/thesis_preamble#45",
+        "-1#./tex/chapter1#50",
+        "-1#./tex/chapter2#51",
+        "-1#./tex/chapter3#52",
+        "-1#./tex/chapter4#53",
+        "-1#./tex/chapter5#54"
     ],
     "usercommands": [
         [
             "\\protect",
             "\\protect"
+        ],
+        [
+            "\\degree",
+            "\\degree"
+        ],
+        [
+            "\\projectLabel",
+            "\\projectLabel"
         ]
     ]
 }

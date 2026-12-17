@@ -12,17 +12,9 @@
                 "text": "document.tex\n"
             }
         ],
-        "CurrentFile": "../../GitHub/mastersThesis/controlEngineering/thesis/main.tex",
+        "CurrentFile": "",
         "FileVersion": 1,
         "Files": [
-            {
-                "Col": 16,
-                "EditorGroup": 0,
-                "FileName": "../../GitHub/mastersThesis/controlEngineering/thesis/main.tex",
-                "FirstLine": 83,
-                "FoldedLines": "",
-                "Line": 94
-            }
         ],
         "MasterFile": "",
         "VerticalSplit": true

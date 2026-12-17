@@ -1,6 +1,7 @@
 #sh ~/.config/scripts/tmux_zsh_autostart.sh
 
 export HOMEBREW_NO_AUTO_UPDATE=1
+export HOMEBREW_DOWNLOAD_CONCURRENCY=1
 
 HISTFILE=~/.zsh_history # location of the history file
 HISTFILESIZE=100000 # history limit of the file on disk

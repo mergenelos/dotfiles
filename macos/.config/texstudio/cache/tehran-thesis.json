@@ -9,7 +9,7 @@
     "labels": [
         "tab:my-table2"
     ],
-    "modified": "Thu Dec 10 17:38:36 2026",
+    "modified": "Sun Dec 13 12:27:08 2026",
     "packages": [
         "a4paper,12pt#class-book",
         "a4paper,12pt#latex-document",
@@ -23,152 +23,84 @@
     ],
     "usercommands": [
         [
-            "\\subject",
-            "\\subject{}"
-        ],
-        [
-            "\\university",
-            "\\university{}"
-        ],
-        [
-            "\\@irfontstrue",
-            "\\@irfontstrue"
-        ],
-        [
-            "\\@irfontsfalse",
-            "\\@irfontsfalse"
-        ],
-        [
-            "\\if@irfonts",
-            "\\if@irfonts"
-        ],
-        [
-            "\\firstadvisor",
-            "\\firstadvisor{}"
-        ],
-        [
-            "\\latindegree",
-            "\\latindegree{}"
-        ],
-        [
-            "\\firstadvisorrank",
-            "\\firstadvisorrank{}"
-        ],
-        [
-            "\\latinfield",
-            "\\latinfield{}"
-        ],
-        [
-            "\\dedication",
-            "\\dedication{}"
-        ],
-        [
-            "\\firstsupervisorrank",
-            "\\firstsupervisorrank{}"
-        ],
-        [
-            "\\latinuniversity",
-            "\\latinuniversity{}"
-        ],
-        [
-            "\\onvan",
-            "\\onvan"
-        ],
-        [
-            "\\name",
-            "\\name{}"
-        ],
-        [
-            "\\by",
-            "\\by"
-        ],
-        [
-            "\\keywords",
-            "\\keywords{}"
-        ],
-        [
-            "\\supervisorfont",
-            "\\supervisorfont"
-        ],
-        [
-            "\\latinthesisdate",
-            "\\latinthesisdate{}"
-        ],
-        [
-            "\\latinsubject",
-            "\\latinsubject{}"
-        ],
-        [
-            "\\@mscthesistrue",
-            "\\@mscthesistrue"
-        ],
-        [
-            "\\@mscthesisfalse",
-            "\\@mscthesisfalse"
-        ],
-        [
-            "\\if@mscthesis",
-            "\\if@mscthesis"
-        ],
-        [
-            "\\secondlatinsupervisor",
-            "\\secondlatinsupervisor{}"
-        ],
-        [
-            "\\latinkeywords",
-            "\\latinkeywords{}"
-        ],
-        [
-            "\\degree",
-            "\\degree{}"
-        ],
-        [
-            "\\latinabstract",
-            "\\latinabstract"
-        ],
-        [
-            "\\latinfaculty",
-            "\\latinfaculty{}"
-        ],
-        [
-            "\\secondsupervisor",
-            "\\secondsupervisor{}"
-        ],
-        [
-            "\\studentID",
-            "\\studentID{}"
-        ],
-        [
-            "\\graduatedeputyrank",
-            "\\graduatedeputyrank{}"
+            "\\secondsupervisorrank",
+            "\\secondsupervisorrank{}"
         ],
         [
             "\\writtenfor",
             "\\writtenfor"
         ],
         [
-            "\\ghadrdaniPage",
-            "\\ghadrdaniPage"
+            "\\externaljudgerank",
+            "\\externaljudgerank{}"
         ],
         [
-            "\\besmPage",
-            "\\besmPage"
+            "\\externaljudge",
+            "\\externaljudge{}"
         ],
         [
-            "\\latindepartment",
-            "\\latindepartment{}"
-        ],
-        [
-            "\\internaljudgerank",
-            "\\internaljudgerank{}"
+            "\\firstlatinadvisor",
+            "\\firstlatinadvisor{}"
         ],
         [
             "\\latinby",
             "\\latinby"
         ],
         [
-            "\\latinsurname",
-            "\\latinsurname{}"
+            "\\name",
+            "\\name{}"
+        ],
+        [
+            "\\besmPage",
+            "\\besmPage"
+        ],
+        [
+            "\\firstadvisorrank",
+            "\\firstadvisorrank{}"
+        ],
+        [
+            "\\latinkeywords",
+            "\\latinkeywords{}"
+        ],
+        [
+            "\\keywords",
+            "\\keywords{}"
+        ],
+        [
+            "\\endtitlepage",
+            "\\endtitlepage"
+        ],
+        [
+            "\\coverPage",
+            "\\coverPage"
+        ],
+        [
+            "\\cleardoublepage",
+            "\\cleardoublepage"
+        ],
+        [
+            "\\latinname",
+            "\\latinname{}"
+        ],
+        [
+            "\\secondlatinsupervisor",
+            "\\secondlatinsupervisor{}"
+        ],
+        [
+            "\\onvan",
+            "\\onvan"
+        ],
+        [
+            "\\surname",
+            "\\surname{}"
+        ],
+        [
+            "\\latintitle",
+            "\\latintitle{}"
+        ],
+        [
+            "\\latinTitlePage",
+            "\\latinTitlePage"
         ],
         [
             "\\@bscthesistrue",
@@ -183,160 +115,228 @@
             "\\if@bscthesis"
         ],
         [
-            "\\cleardoublepage",
-            "\\cleardoublepage"
+            "\\titlePage",
+            "\\titlePage"
         ],
         [
-            "\\field",
-            "\\field{}"
-        ],
-        [
-            "\\internaljudge",
-            "\\internaljudge{}"
-        ],
-        [
-            "\\esalatPage",
-            "\\esalatPage"
-        ],
-        [
-            "\\mojavezPage",
-            "\\mojavezPage"
-        ],
-        [
-            "\\en",
-            "\\en-abstract{}"
-        ],
-        [
-            "\\latinauthor",
-            "\\latinauthor{}"
-        ],
-        [
-            "\\taghdimPage",
-            "\\taghdimPage"
-        ],
-        [
-            "\\latinname",
-            "\\latinname{}"
-        ],
-        [
-            "\\signature",
-            "\\signature"
-        ],
-        [
-            "\\externaljudgeuniversity",
-            "\\externaljudgeuniversity{}"
-        ],
-        [
-            "\\latinTitlePage",
-            "\\latinTitlePage"
-        ],
-        [
-            "\\secondsupervisorrank",
-            "\\secondsupervisorrank{}"
-        ],
-        [
-            "\\secondadvisor",
-            "\\secondadvisor{}"
+            "\\secondsupervisor",
+            "\\secondsupervisor{}"
         ],
         [
             "\\faculty",
             "\\faculty{}"
         ],
         [
-            "\\acknowledgement",
-            "\\acknowledgement{}"
-        ],
-        [
-            "\\secondlatinadvisor",
-            "\\secondlatinadvisor{}"
+            "\\titlepage",
+            "\\titlepage"
         ],
         [
             "\\projectLabel",
             "\\projectLabel{}"
         ],
         [
-            "\\davaranPage",
-            "\\davaranPage"
+            "\\@mscthesistrue",
+            "\\@mscthesistrue"
         ],
         [
-            "\\graduatedeputy",
-            "\\graduatedeputy{}"
+            "\\@mscthesisfalse",
+            "\\@mscthesisfalse"
         ],
         [
-            "\\fa",
-            "\\fa-abstract{}"
+            "\\if@mscthesis",
+            "\\if@mscthesis"
         ],
         [
-            "\\externaljudge",
-            "\\externaljudge{}"
+            "\\secondadvisor",
+            "\\secondadvisor{}"
         ],
         [
-            "\\college",
-            "\\college{}"
+            "\\latinsubject",
+            "\\latinsubject{}"
         ],
         [
-            "\\latintitle",
-            "\\latintitle{}"
+            "\\firstsupervisorrank",
+            "\\firstsupervisorrank{}"
         ],
         [
-            "\\department",
-            "\\department{}"
+            "\\subject",
+            "\\subject{}"
         ],
         [
-            "\\titlePage",
-            "\\titlePage"
+            "\\taghdimPage",
+            "\\taghdimPage"
+        ],
+        [
+            "\\latinsurname",
+            "\\latinsurname{}"
+        ],
+        [
+            "\\ghadrdaniPage",
+            "\\ghadrdaniPage"
+        ],
+        [
+            "\\baselinestretch",
+            "\\baselinestretch"
         ],
         [
             "\\firstsupervisor",
             "\\firstsupervisor{}"
         ],
         [
+            "\\latinauthor",
+            "\\latinauthor{}"
+        ],
+        [
+            "\\mojavezPage",
+            "\\mojavezPage"
+        ],
+        [
+            "\\degree",
+            "\\degree{}"
+        ],
+        [
+            "\\@irfontstrue",
+            "\\@irfontstrue"
+        ],
+        [
+            "\\@irfontsfalse",
+            "\\@irfontsfalse"
+        ],
+        [
+            "\\if@irfonts",
+            "\\if@irfonts"
+        ],
+        [
+            "\\davaranPage",
+            "\\davaranPage"
+        ],
+        [
+            "\\acknowledgement",
+            "\\acknowledgement{}"
+        ],
+        [
+            "\\latindegree",
+            "\\latindegree{}"
+        ],
+        [
             "\\firstlatinsupervisor",
             "\\firstlatinsupervisor{}"
         ],
         [
-            "\\externaljudgerank",
-            "\\externaljudgerank{}"
-        ],
-        [
-            "\\thesisdate",
-            "\\thesisdate{}"
-        ],
-        [
-            "\\coverPage",
-            "\\coverPage"
-        ],
-        [
-            "\\latincollege",
-            "\\latincollege{}"
-        ],
-        [
-            "\\surname",
-            "\\surname{}"
-        ],
-        [
-            "\\titlepage",
-            "\\titlepage"
-        ],
-        [
-            "\\endtitlepage",
-            "\\endtitlepage"
+            "\\latindepartment",
+            "\\latindepartment{}"
         ],
         [
             "\\abstractPage",
             "\\abstractPage"
         ],
         [
-            "\\firstlatinadvisor",
-            "\\firstlatinadvisor{}"
+            "\\internaljudge",
+            "\\internaljudge{}"
+        ],
+        [
+            "\\department",
+            "\\department{}"
+        ],
+        [
+            "\\latinfaculty",
+            "\\latinfaculty{}"
+        ],
+        [
+            "\\dedication",
+            "\\dedication{}"
+        ],
+        [
+            "\\graduatedeputy",
+            "\\graduatedeputy{}"
+        ],
+        [
+            "\\by",
+            "\\by"
+        ],
+        [
+            "\\latinabstract",
+            "\\latinabstract"
         ],
         [
             "\\secondadvisorrank",
             "\\secondadvisorrank{}"
         ],
         [
-            "\\baselinestretch",
-            "\\baselinestretch"
+            "\\latinuniversity",
+            "\\latinuniversity{}"
+        ],
+        [
+            "\\internaljudgerank",
+            "\\internaljudgerank{}"
+        ],
+        [
+            "\\en",
+            "\\en-abstract{}"
+        ],
+        [
+            "\\supervisorfont",
+            "\\supervisorfont"
+        ],
+        [
+            "\\latinfield",
+            "\\latinfield{}"
+        ],
+        [
+            "\\graduatedeputyrank",
+            "\\graduatedeputyrank{}"
+        ],
+        [
+            "\\college",
+            "\\college{}"
+        ],
+        [
+            "\\fa",
+            "\\fa-abstract{}"
+        ],
+        [
+            "\\field",
+            "\\field{}"
+        ],
+        [
+            "\\studentID",
+            "\\studentID{}"
+        ],
+        [
+            "\\firstadvisor",
+            "\\firstadvisor{}"
+        ],
+        [
+            "\\thesisdate",
+            "\\thesisdate{}"
+        ],
+        [
+            "\\latinthesisdate",
+            "\\latinthesisdate{}"
+        ],
+        [
+            "\\externaljudgeuniversity",
+            "\\externaljudgeuniversity{}"
+        ],
+        [
+            "\\university",
+            "\\university{}"
+        ],
+        [
+            "\\signature",
+            "\\signature"
+        ],
+        [
+            "\\latincollege",
+            "\\latincollege{}"
+        ],
+        [
+            "\\secondlatinadvisor",
+            "\\secondlatinadvisor{}"
+        ],
+        [
+            "\\esalatPage",
+            "\\esalatPage"
         ]
     ]
 }

@@ -8,44 +8,44 @@
     "filename": "/Users/mergenelos/GitHub/mastersThesis/controlEngineering/thesis/tex/commands.tex",
     "labels": [
     ],
-    "modified": "Thu Dec 10 18:53:47 2026",
+    "modified": "Sun Dec 13 12:27:10 2026",
     "packages": [
-        "#indentfirst",
-        "final#graphicx",
-        "unicode=true,pagebackref=true, colorlinks,linkcolor=blue,citecolor=blue,final#hyperref",
-        "unicode=true,pagebackref=true, colorlinks,linkcolor=blue,citecolor=blue,final#nameref",
-        "#tabulary",
-        "#lastpage",
-        "#enumitem",
+        "final#listings",
+        "export#adjustbox",
+        "#framed",
+        "#tikz",
         "#morewrites",
-        "subfigure#tocloft",
-        "pagebackref=false#hyperref",
-        "pagebackref=false#nameref",
+        "a4paper, top=40mm, bottom=40mm, outer=25mm, inner=35mm#geometry",
+        "#rotating",
         "#amsmath",
         "#amssymb",
         "#amsthm",
-        "#rotating",
-        "#tabularx",
-        "#algorithmic",
-        "final#listings",
-        "obeyDraft#todonotes",
-        "extrafootnotefeatures, localize=on, displaymathdigits=persian#xepersian",
         "#etoolbox",
+        "#ifdraft",
+        "usenames,dvipsnames,svgnames,table#xcolor",
+        "#lastpage",
+        "#algorithmic",
+        "nottoc#tocbibind",
+        "xindy,toc,acronym,nonumberlist=true#glossaries",
         "#subfig",
         "#algorithm",
-        "export#adjustbox",
-        "#makeidx",
-        "#float",
-        "nottoc#tocbibind",
-        "usenames,dvipsnames,svgnames,table#xcolor",
-        "#setspace",
-        "xindy,toc,acronym,nonumberlist=true#glossaries",
-        "a4paper, top=40mm, bottom=40mm, outer=25mm, inner=35mm#geometry",
-        "firstpage#draftwatermark",
         "#fancyhdr",
-        "#ifdraft",
-        "#framed",
-        "#tikz"
+        "#tabularx",
+        "obeyDraft#todonotes",
+        "#tabulary",
+        "final#graphicx",
+        "firstpage#draftwatermark",
+        "#float",
+        "unicode=true,pagebackref=true, colorlinks,linkcolor=blue,citecolor=blue,final#hyperref",
+        "unicode=true,pagebackref=true, colorlinks,linkcolor=blue,citecolor=blue,final#nameref",
+        "extrafootnotefeatures, localize=on, displaymathdigits=persian#xepersian",
+        "pagebackref=false#hyperref",
+        "pagebackref=false#nameref",
+        "#indentfirst",
+        "#makeidx",
+        "#enumitem",
+        "#setspace",
+        "subfigure#tocloft"
     ],
     "refs": [
     ],
@@ -54,124 +54,56 @@
     ],
     "usercommands": [
         [
-            "\\algorithmicand",
-            "\\algorithmicand"
-        ],
-        [
             "\\newblock",
             "\\newblock"
         ],
         [
-            "\\algorithmicuntil",
-            "\\algorithmicuntil"
-        ],
-        [
-            "\\ORIG@@BR@@@@lbibitem",
-            "\\ORIG@@BR@@@@lbibitem"
-        ],
-        [
-            "\\algorithmicif",
-            "\\algorithmicif"
-        ],
-        [
-            "\\algorithmicendwhile",
-            "\\algorithmicendwhile"
-        ],
-        [
-            "\\algorithmicendif",
-            "\\algorithmicendif"
-        ],
-        [
-            "\\mylenprt",
-            "\\mylenprt"
-        ],
-        [
-            "\\englishgloss",
-            "\\englishgloss{}{}"
-        ],
-        [
-            "\\algorithmicrepeat",
-            "\\algorithmicrepeat"
-        ],
-        [
-            "\\chaptermark",
-            "\\chaptermark{}"
-        ],
-        [
-            "\\BR",
-            "\\BR@@lbibitem"
-        ],
-        [
-            "lemma",
-            "\\end{lemma}"
-        ],
-        [
-            "lemma",
-            "\\begin{lemma}"
-        ],
-        [
-            "\\mylenchp",
-            "\\mylenchp"
-        ],
-        [
-            "\\ORIG@@BR@@@@bibitem",
-            "\\ORIG@@BR@@@@bibitem"
-        ],
-        [
-            "\\algorithmicto",
-            "\\algorithmicto"
-        ],
-        [
-            "\\algorithmicendfor",
-            "\\algorithmicendfor"
-        ],
-        [
-            "\\algorithmictrue",
-            "\\algorithmictrue"
-        ],
-        [
-            "\\algorithmicoutputs",
-            "\\algorithmicoutputs"
-        ],
-        [
-            "\\listalgorithmname",
-            "\\listalgorithmname"
+            "\\algorithmicor",
+            "\\algorithmicor"
         ],
         [
             "\\lstlistingname",
             "\\lstlistingname"
         ],
         [
-            "\\algorithmiccomment",
-            "\\algorithmiccomment{}"
+            "\\@@todonotes@@MissingFigureDown",
+            "\\@@todonotes@@MissingFigureDown"
         ],
         [
-            "\\algorithmicthen",
-            "\\algorithmicthen"
+            "\\algorithmicensure",
+            "\\algorithmicensure"
         ],
         [
-            "remark",
-            "\\end{remark}"
+            "\\citelatin",
+            "\\citelatin"
         ],
         [
-            "remark",
-            "\\begin{remark}"
+            "\\پ",
+            "\\پ"
         ],
         [
-            "\\algorithmicfor",
-            "\\algorithmicfor"
+            "\\algorithmicendloop",
+            "\\algorithmicendloop"
         ],
         [
-            "\\mylenapp",
-            "\\mylenapp"
+            "\\algorithmicoutputs",
+            "\\algorithmicoutputs"
         ],
         [
-            "\\citeplatin",
-            "\\citeplatin"
+            "\\mylenchp",
+            "\\mylenchp"
         ],
         [
-            "\\algorithmicwhile",
-            "\\algorithmicwhile"
+            "\\algorithmicif",
+            "\\algorithmicif"
+        ],
+        [
+            "\\algorithmicreturn",
+            "\\algorithmicreturn"
+        ],
+        [
+            "\\algorithmicand",
+            "\\algorithmicand"
         ],
         [
             "\\persiangloss",
@@ -186,164 +118,20 @@
             "\\begin{example}"
         ],
         [
-            "\\algorithmicloop",
-            "\\algorithmicloop"
-        ],
-        [
-            "\\latintitlefont",
-            "\\latintitlefont"
-        ],
-        [
-            "\\BR",
-            "\\BR@@bibitem"
-        ],
-        [
-            "\\@@dotsep",
-            "\\@@dotsep"
-        ],
-        [
-            "\\listoftodos",
-            "\\listoftodos"
-        ],
-        [
-            "\\algorithmicensure",
-            "\\algorithmicensure"
-        ],
-        [
-            "\\algorithmicprint",
-            "\\algorithmicprint"
-        ],
-        [
-            "\\algorithmicglobals",
-            "\\algorithmicglobals"
-        ],
-        [
-            "\\thesubsection",
-            "\\thesubsection"
-        ],
-        [
-            "\\@@todonotes@@MissingFigureUp",
-            "\\@@todonotes@@MissingFigureUp"
-        ],
-        [
-            "\\latintitlefont",
-            "\\latintitlefont"
-        ],
-        [
-            "\\algorithmicfalse",
-            "\\algorithmicfalse"
-        ],
-        [
-            "\\lstlistlistingname",
-            "\\lstlistlistingname"
-        ],
-        [
-            "\\bibname",
-            "\\bibname"
-        ],
-        [
-            "\\algorithmicnot",
-            "\\algorithmicnot"
-        ],
-        [
-            "\\algorithmicelse",
-            "\\algorithmicelse"
-        ],
-        [
-            "\\listfigurename",
-            "\\listfigurename"
-        ],
-        [
-            "corollary",
-            "\\end{corollary}"
-        ],
-        [
-            "corollary",
-            "\\begin{corollary}"
-        ],
-        [
-            "\\titlefont",
-            "\\titlefont"
-        ],
-        [
-            "\\@@todonotes@@MissingFigureText",
-            "\\@@todonotes@@MissingFigureText"
-        ],
-        [
-            "\\algorithmicendloop",
-            "\\algorithmicendloop"
-        ],
-        [
-            "\\@@todonotes@@MissingFigureDown",
-            "\\@@todonotes@@MissingFigureDown"
-        ],
-        [
-            "definition",
-            "\\end{definition}"
-        ],
-        [
-            "definition",
-            "\\begin{definition}"
-        ],
-        [
-            "\\algorithmicrequire",
-            "\\algorithmicrequire"
-        ],
-        [
-            "\\thesection",
-            "\\thesection"
-        ],
-        [
-            "\\titlefont",
-            "\\titlefont"
-        ],
-        [
-            "\\headrulewidth",
-            "\\headrulewidth"
-        ],
-        [
-            "\\abstractname",
-            "\\abstractname"
-        ],
-        [
-            "\\proofname",
-            "\\proofname"
-        ],
-        [
-            "\\پ",
-            "\\پ"
-        ],
-        [
-            "\\algorithmicdo",
-            "\\algorithmicdo"
-        ],
-        [
-            "\\listtodoname",
-            "\\listtodoname"
-        ],
-        [
-            "\\rightmark",
-            "\\rightmark{}"
-        ],
-        [
-            "\\citep",
-            "\\citep"
-        ],
-        [
-            "\\citelatin",
-            "\\citelatin"
-        ],
-        [
             "\\algorithmicforall",
             "\\algorithmicforall"
         ],
         [
-            "\\algorithmicxor",
-            "\\algorithmicxor"
+            "\\cftchapaftersnum",
+            "\\cftchapaftersnum"
         ],
         [
-            "\\algorithmicinputs",
-            "\\algorithmicinputs"
+            "\\titlefont",
+            "\\titlefont"
+        ],
+        [
+            "\\algorithmicrepeat",
+            "\\algorithmicrepeat"
         ],
         [
             "theorem",
@@ -354,20 +142,72 @@
             "\\begin{theorem}"
         ],
         [
-            "\\algorithmicend",
-            "\\algorithmicend"
+            "\\algorithmicuntil",
+            "\\algorithmicuntil"
         ],
         [
-            "\\cftpartpresnum",
-            "\\cftpartpresnum"
+            "\\algorithmicprint",
+            "\\algorithmicprint"
         ],
         [
             "\\p@@subfigure",
             "\\p@@subfigure"
         ],
         [
-            "\\cftchapaftersnum",
-            "\\cftchapaftersnum"
+            "\\cftpartpresnum",
+            "\\cftpartpresnum"
+        ],
+        [
+            "\\citep",
+            "\\citep"
+        ],
+        [
+            "\\listoftodos",
+            "\\listoftodos"
+        ],
+        [
+            "\\algorithmicwhile",
+            "\\algorithmicwhile"
+        ],
+        [
+            "\\latintitlefont",
+            "\\latintitlefont"
+        ],
+        [
+            "\\algorithmicglobals",
+            "\\algorithmicglobals"
+        ],
+        [
+            "\\mylenprt",
+            "\\mylenprt"
+        ],
+        [
+            "corollary",
+            "\\end{corollary}"
+        ],
+        [
+            "corollary",
+            "\\begin{corollary}"
+        ],
+        [
+            "\\algorithmicelse",
+            "\\algorithmicelse"
+        ],
+        [
+            "\\algorithmicendfor",
+            "\\algorithmicendfor"
+        ],
+        [
+            "\\algorithmicnot",
+            "\\algorithmicnot"
+        ],
+        [
+            "\\algorithmicrequire",
+            "\\algorithmicrequire"
+        ],
+        [
+            "\\proofname",
+            "\\proofname"
         ],
         [
             "proposition",
@@ -378,28 +218,188 @@
             "\\begin{proposition}"
         ],
         [
-            "\\listtablename",
-            "\\listtablename"
+            "\\chaptermark",
+            "\\chaptermark{}"
         ],
         [
-            "\\algorithmicbody",
-            "\\algorithmicbody"
+            "\\BR",
+            "\\BR@@bibitem"
+        ],
+        [
+            "\\algorithmicinputs",
+            "\\algorithmicinputs"
+        ],
+        [
+            "\\titlefont",
+            "\\titlefont"
+        ],
+        [
+            "\\citeplatin",
+            "\\citeplatin"
+        ],
+        [
+            "\\bibname",
+            "\\bibname"
+        ],
+        [
+            "\\algorithmicfor",
+            "\\algorithmicfor"
+        ],
+        [
+            "\\lstlistlistingname",
+            "\\lstlistlistingname"
+        ],
+        [
+            "\\cftchappresnum",
+            "\\cftchappresnum"
+        ],
+        [
+            "\\englishgloss",
+            "\\englishgloss{}{}"
+        ],
+        [
+            "lemma",
+            "\\end{lemma}"
+        ],
+        [
+            "lemma",
+            "\\begin{lemma}"
+        ],
+        [
+            "\\algorithmicdo",
+            "\\algorithmicdo"
+        ],
+        [
+            "\\algorithmicend",
+            "\\algorithmicend"
+        ],
+        [
+            "\\@@todonotes@@MissingFigureText",
+            "\\@@todonotes@@MissingFigureText"
+        ],
+        [
+            "\\algorithmicxor",
+            "\\algorithmicxor"
+        ],
+        [
+            "definition",
+            "\\end{definition}"
+        ],
+        [
+            "definition",
+            "\\begin{definition}"
+        ],
+        [
+            "\\BR",
+            "\\BR@@lbibitem"
+        ],
+        [
+            "\\latintitlefont",
+            "\\latintitlefont"
+        ],
+        [
+            "\\listtodoname",
+            "\\listtodoname"
+        ],
+        [
+            "\\listfigurename",
+            "\\listfigurename"
+        ],
+        [
+            "\\rightmark",
+            "\\rightmark{}"
+        ],
+        [
+            "\\ORIG@@BR@@@@lbibitem",
+            "\\ORIG@@BR@@@@lbibitem"
+        ],
+        [
+            "\\mylenapp",
+            "\\mylenapp"
+        ],
+        [
+            "remark",
+            "\\end{remark}"
+        ],
+        [
+            "remark",
+            "\\begin{remark}"
+        ],
+        [
+            "\\algorithmicto",
+            "\\algorithmicto"
+        ],
+        [
+            "\\algorithmicloop",
+            "\\algorithmicloop"
+        ],
+        [
+            "\\listalgorithmname",
+            "\\listalgorithmname"
+        ],
+        [
+            "\\thesubsection",
+            "\\thesubsection"
+        ],
+        [
+            "\\@@todonotes@@MissingFigureUp",
+            "\\@@todonotes@@MissingFigureUp"
+        ],
+        [
+            "\\ORIG@@BR@@@@bibitem",
+            "\\ORIG@@BR@@@@bibitem"
+        ],
+        [
+            "\\headrulewidth",
+            "\\headrulewidth"
+        ],
+        [
+            "\\algorithmicfalse",
+            "\\algorithmicfalse"
+        ],
+        [
+            "\\algorithmicendif",
+            "\\algorithmicendif"
         ],
         [
             "\\thebibliography",
             "\\thebibliography{}"
         ],
         [
-            "\\algorithmicreturn",
-            "\\algorithmicreturn"
+            "\\@@dotsep",
+            "\\@@dotsep"
         ],
         [
-            "\\algorithmicor",
-            "\\algorithmicor"
+            "\\listtablename",
+            "\\listtablename"
         ],
         [
-            "\\cftchappresnum",
-            "\\cftchappresnum"
+            "\\abstractname",
+            "\\abstractname"
+        ],
+        [
+            "\\algorithmicbody",
+            "\\algorithmicbody"
+        ],
+        [
+            "\\algorithmiccomment",
+            "\\algorithmiccomment{}"
+        ],
+        [
+            "\\algorithmicthen",
+            "\\algorithmicthen"
+        ],
+        [
+            "\\algorithmicendwhile",
+            "\\algorithmicendwhile"
+        ],
+        [
+            "\\thesection",
+            "\\thesection"
+        ],
+        [
+            "\\algorithmictrue",
+            "\\algorithmictrue"
         ]
     ]
 }

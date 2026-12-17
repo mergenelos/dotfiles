@@ -1,0 +1,293 @@
+tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae", trusted: true
+tap "gerlero/openfoam"
+tap "nikitabobko/tap"
+tap "sass/sass", trusted: { formulae: ["sass"] }
+tap "zerobrewhq/tap"
+# Arduino command-line interface
+brew "arduino-cli"
+# Zsh completion for conda
+brew "conda-zsh-completion"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Reference implementation of Sass, written in Dart
+brew "dart-sass"
+# Display graphs and colors of file system space/usage
+brew "dfc"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Lean Theorem Prover installer and version manager
+brew "elan-init"
+# Modern, maintained replacement for ls
+brew "eza"
+# Like neofetch, but much faster because written mostly in C
+brew "fastfetch"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# 3D finite element grid generator with CAD engine
+brew "gmsh"
+# Development framework for multimedia applications
+brew "gstreamer"
+# Open-source video transcoder available for Linux, Mac, and Windows
+brew "handbrake"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
+# Self-improving AI agent that creates skills from experience
+brew "hermes-agent"
+# Improved top (interactive process viewer)
+brew "htop"
+# Configurable static site generator
+brew "hugo"
+# Interactive environments for writing and running code
+brew "jupyterlab"
+# GStreamer Plugin for libnice
+brew "libnice-gstreamer"
+# Access large language models from the command-line
+brew "llm"
+# Remote terminal application
+brew "mosh"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Media player based on MPlayer and mplayer2
+brew "mpv"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Port scanning utility for large networks
+brew "nmap"
+# Package for scientific computing with Python
+brew "numpy"
+# AI agent toolkit
+brew "pi-coding-agent"
+# Package management made easy
+brew "pixi"
+# Wrapper to colorize and simplify ping's output
+brew "prettyping"
+# Python interface to gdbm
+brew "python-gdbm@3.14"
+# Python library for creating static, animated, and interactive visualizations
+brew "python-matplotlib"
+# Python interface to Tcl/Tk
+brew "python-tk@3.14"
+# Extremely fast Python linter, written in Rust
+brew "ruff"
+# Software for mathematics, science, and engineering
+brew "scipy"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Terminal multiplexer
+brew "tmux"
+# Extremely fast Python type checker, written in Rust
+brew "ty"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Generator for LS_COLORS with support for multiple color themes
+brew "vivid"
+# Userspace Go implementation of WireGuard
+brew "wireguard-go"
+# Tools for the WireGuard secure network tunnel
+brew "wireguard-tools"
+# Network analyzer and capture tool - without graphical user interface
+brew "wireshark"
+# Tunnel all your traffic over Websocket or HTTP2
+brew "wstunnel"
+# Platform for building proxies to bypass network restrictions
+brew "xray"
+# Blazing fast terminal file manager written in Rust, based on async I/O
+brew "yazi"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# Real-time type-ahead completion for Zsh
+brew "zsh-autocomplete"
+# Fish-like fast/unobtrusive autosuggestions for zsh
+brew "zsh-autosuggestions"
+# Additional completion definitions for zsh
+brew "zsh-completions"
+# Feature-rich syntax highlighting for Zsh
+brew "zsh-fast-syntax-highlighting"
+# Zsh port of Fish shell's history search
+brew "zsh-history-substring-search"
+# Fish shell like syntax highlighting for zsh
+brew "zsh-syntax-highlighting"
+# ZSH plugin that reminds you to use existing aliases for commands you just typed
+brew "zsh-you-should-use"
+# A window border system for macOS
+brew "felixkratz/formulae/borders"
+# Custom macOS statusbar with shell plugin, interaction and graph support
+brew "felixkratz/formulae/sketchybar"
+# Fast package manager for Homebrew packages, written in Rust
+brew "zerobrewhq/tap/zerobrew", trusted: true
+# AeroSpace is an i3-like tiling window manager for macOS
+cask "nikitabobko/tap/aerospace", trusted: true
+# Image editing and design software
+cask "affinity"
+# Distribution of the Python and R programming languages for scientific computing
+cask "anaconda"
+# Android SDK component
+cask "android-platform-tools"
+# Electronics prototyping platform
+cask "arduino-ide"
+# Multi-track audio editor and recorder
+cask "audacity"
+# 3D creation suite
+cask "blender"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
+# Music player and library organiser
+cask "clementine"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
+# Online diagram software
+cask "drawio"
+# Web browser
+cask "firefox"
+# Hack patched with Nerd Fonts developer icons
+cask "font-hack-nerd-font"
+# Application icon font for SketchyBar
+cask "font-sketchybar-app-font"
+# Ubuntu Mono patched with Nerd Fonts developer icons
+cask "font-ubuntu-mono-nerd-font"
+# 3D parametric modeller
+cask "freecad"
+# Folder comparison and synchronization software
+cask "freefilesync"
+# Desktop client for GitHub repositories
+cask "github"
+# Client for the Google Drive storage service
+cask "google-drive"
+# Native desktop AI assistant from Google
+cask "google-gemini"
+# Open-source video transcoder
+cask "handbrake-app"
+# Open-source desktop AI agent
+cask "hermes-desktop"
+# Homebrew's official GUI
+cask "homebrew-app"
+# Vector graphics editor
+cask "inkscape"
+# Download manager
+cask "jdownloader"
+# JetBrains tools manager
+cask "jetbrains-toolbox"
+# Communicate with your handheld devices
+cask "kde-connect"
+# File archiver
+cask "keka"
+# Electronics design automation suite
+cask "kicad"
+# GPU-based terminal emulator
+cask "kitty"
+# Free and open-source painting and sketching program
+cask "krita"
+# Discover, download, and run local LLMs
+cask "lm-studio"
+# Full TeX Live distribution with GUI applications
+cask "mactex"
+# Open-source download manager
+cask "motrix"
+# General purpose physics engine
+cask "mujoco"
+# Open-source software for live streaming and screen recording
+cask "obs"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Interactive whiteboard application
+cask "openboard"
+# Open-source toolbox for Computational Fluid Dynamics (CFD)
+cask "gerlero/openfoam/openfoam", trusted: true
+# Real-time strategy game engine for Westwood games
+cask "openra"
+# Client program for the OpenVPN Access Server
+cask "openvpn-connect"
+# Data analysis and visualization application
+cask "paraview"
+# G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)
+cask "prusaslicer"
+# Peer to peer Bitorrent client
+cask "qbittorrent"
+# Thumbnails, static previews, cover art and metadata for video files
+cask "quicklook-video"
+# Control your tools with a few keystrokes
+cask "raycast"
+# Music streaming service
+cask "spotify"
+# Video game digital distribution service
+cask "steam"
+# Git client
+cask "sublime-merge"
+# Text editor for code, markup and prose
+cask "sublime-text"
+# Messaging app with a focus on speed and security
+cask "telegram"
+# LaTeX editor
+cask "texstudio"
+# Menu bar manager
+cask "thaw"
+# Unpacks archive files
+cask "the-unarchiver"
+# Customizable email client
+cask "thunderbird"
+# 3D printer and slicing GUI
+cask "ultimaker-cura"
+# Virtual machines UI using QEMU
+cask "utm"
+# Open-source code editor
+cask "visual-studio-code"
+# Multimedia player
+cask "vlc"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
+# Live wallpaper app
+cask "wallspace"
+# Rust-based terminal
+cask "warp"
+# Network protocol analyzer
+cask "wireshark-app"
+vscode "alexnesnes.teleplot"
+vscode "appliedengdesign.vscode-gcode-syntax"
+vscode "astral-sh.ty"
+vscode "catppuccin.catppuccin-vsc"
+vscode "catppuccin.catppuccin-vsc-icons"
+vscode "charliermarsh.ruff"
+vscode "davidanson.vscode-markdownlint"
+vscode "eamodio.gitlens"
+vscode "esbenp.prettier-vscode"
+vscode "firefox-devtools.vscode-firefox-debug"
+vscode "formulahendry.auto-close-tag"
+vscode "formulahendry.code-runner"
+vscode "github.github-vscode-theme"
+vscode "leanprover.lean4"
+vscode "ms-azuretools.vscode-containers"
+vscode "ms-azuretools.vscode-docker"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-toolsai.jupyter"
+vscode "ms-toolsai.jupyter-keymap"
+vscode "ms-toolsai.jupyter-renderers"
+vscode "ms-toolsai.vscode-jupyter-cell-tags"
+vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "ms-vscode-remote.remote-containers"
+vscode "ms-vscode.cmake-tools"
+vscode "ms-vscode.cpp-devtools"
+vscode "ms-vscode.cpptools"
+vscode "ms-vscode.cpptools-extension-pack"
+vscode "ms-vscode.cpptools-themes"
+vscode "naumovs.color-highlight"
+vscode "oderwat.indent-rainbow"
+vscode "platformio.platformio-ide"
+vscode "redhat.vscode-yaml"
+vscode "ryanolsonx.solarized"
+vscode "tombi-toml.tombi"
+vscode "tonybaloney.vscode-pets"
+vscode "twxs.cmake"
+vscode "vscode-icons-team.vscode-icons"

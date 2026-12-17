@@ -1,6 +1,8 @@
 # Place a copy of this config to ~/.aerospace.toml
 # After that, you can edit ~/.aerospace.toml to your liking
 
+experimental-native-tabs = true
+
 # Config version for compatibility and deprecations
 # See: https://nikitabobko.github.io/AeroSpace/guide#config-version
 # Fallback value (if you omit the key): config-version = 1
@@ -67,7 +69,7 @@ persistent-workspaces = ["1", "2", "3", "4"]
 # See: https://nikitabobko.github.io/AeroSpace/commands#mode
 on-mode-changed = ""
 
-focus-follows-mouse.enabled = false
+focus-follows-mouse.enabled = true
 
 # Possible values: (qwerty|dvorak|colemak)
 # See https://nikitabobko.github.io/AeroSpace/guide#key-mapping

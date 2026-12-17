@@ -13,3 +13,8 @@ export PATH="$PATH:/Users/mergenelos/Library/Application Support/JetBrains/Toolb
 # The original version is saved in .zprofile.pysave
 PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:${PATH}"
 export PATH
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+
+export PATH="$HOME/.elan/bin:$PATH"

@@ -1,0 +1,32 @@
+{
+  "capabilities" : {
+    "clipboard" : false,
+    "files" : false,
+    "network" : [
+
+    ],
+    "programs" : [
+
+    ]
+  },
+  "catalog" : "r00tnix\/omniwm-widgets\/widgets\/divider",
+  "commit" : "0f3a6ff85d82756b00d2570f9cfb24b848c3843f",
+  "files" : {
+    "LICENSE" : "26017b67f1b00ad2ece48209a6c94447439c2cad72652821525ed4f4d36c62ef",
+    "README.md" : "a93bf6f6285e4cd4cbeacb692d223d31e018133ef2988d7bba00a1d21f31cda3",
+    "component.luau" : "7ed5da67fd7b4dd1c1068df6d7eba6e18e6dc370a98c3f489561213f759c9cbe",
+    "component.manifest.luau" : "6b01cf0f9cc79452a740e0adc64c997211805535d9c8ff6fd40cacc991dd1d91",
+    "init.luau" : "3c851b3778a82f28782098454c6bfa720bc51a0ae70817f77f02f6e8e0573119",
+    "look.luau" : "173449f41c8769262d57163ea91aa80198ffab3218dec28e0b0f7f7f1cce5846",
+    "settings.luau" : "9a70e02b6f7113d518f92168974adc0a7a446ddcf50e81614279a28df3e2d23b"
+  },
+  "kind" : "widget",
+  "origin" : {
+    "kind" : "widget",
+    "path" : "widgets\/divider",
+    "repository" : 1498746079
+  },
+  "payload" : "3e24b01e0d1d163c8b9d53acab8f9e0484f136c110591d02e67776cb3a379043",
+  "source" : "catalog:r00tnix\/omniwm-widgets\/widgets\/divider",
+  "version" : "1.0.0"
+}

@@ -1,7 +1,8 @@
 #sh ~/.config/scripts/tmux_zsh_autostart.sh
 
 export HOMEBREW_NO_AUTO_UPDATE=1
-export HOMEBREW_DOWNLOAD_CONCURRENCY=1
+export HOMEBREW_NO_ENV_HINTS=1
+#export HOMEBREW_DOWNLOAD_CONCURRENCY=1
 
 HISTFILE=~/.zsh_history # location of the history file
 HISTFILESIZE=100000 # history limit of the file on disk
@@ -55,7 +56,7 @@ eval "$(zoxide init --cmd cd zsh)"
 export BROWSER=/usr/bin/firefox
 export TERMINAL=/opt/homebrew/bin/kitty
 export EDITOR=/usr/bin/vim
-export VISUAL=/usr/bin/subl4
+export VISUAL=/opt/homebrew/bin/code
 export FILEMANAGER=/usr/bin/pcmanfm
 export MENU=/home/mak/.config/rofi/bin/launcher_text
 export DMENU="dmenu_run -fn 'UbuntuMono Nerd Font:pixelsize=18' -nb '#073642' -nf '#888888' -sb '#00BAA7' -sf '#ffffff' -i -p 'Run:'"

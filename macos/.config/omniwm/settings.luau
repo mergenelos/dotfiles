@@ -1350,15 +1350,8 @@ local settings: OmniWMSettings = {
         monitorMode = "focusedWindow",
         opacity = 0.1,
         position = "top",
-        provider = "ghostty",
+        provider = "kitty",
         widthPercent = 70,
-        kitty = {
-            placement = {
-                heightPercent = 50,
-                position = "top",
-                widthPercent = 70,
-            },
-        },
     },
     routing = {
         arrangements = {

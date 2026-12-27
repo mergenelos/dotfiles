@@ -102,7 +102,7 @@ local settings: OmniWMSettings = {
     appearance = {
         tabRailAppIcons = true,
         tabRailMode = "reserved",
-        tabRailPosition = "top",
+        tabRailPosition = "left",
     },
     borders = {
         aboveWindows = true,
@@ -1262,7 +1262,7 @@ local settings: OmniWMSettings = {
         entries = {},
         shell = "system",
         shellExecutable = "",
-        terminal = "terminal",
+        terminal = "kitty",
     },
     monitorBarOverrides = {},
     monitorBorderOverrides = {},
@@ -1302,7 +1302,7 @@ local settings: OmniWMSettings = {
         moveWindowStacksIntoColumn = true,
         overscrollVisibleStripPercent = 5,
         resizeStepPercent = 5,
-        showSharedEdgePreviews = false,
+        showSharedEdgePreviews = true,
         shrinkToFit = false,
         singleWindowFit = "fill",
         visibleContainerCount = 1,

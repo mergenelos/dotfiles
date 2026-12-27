@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.25.0/stablebar.schema.json",
+  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.26.0-beta.20261226212703.2916/stablebar.schema.json",
   "theme": {
     "id": "catppuccin",
     "version": "1.1.0"
@@ -155,7 +155,11 @@
       "id": "menu-bar-items",
       "position": "right",
       "type": "menuBarItems",
-      "group": "group-3"
+      "group": "group-3",
+      "hidden": [],
+      "shown": [
+        "symbol"
+      ]
     },
     {
       "id": "quick-toggles",
@@ -167,7 +171,12 @@
       "id": "widget-13883784",
       "position": "right",
       "type": "inputSource",
-      "group": "group-3"
+      "group": "group-3",
+      "display": [
+        "builtIn",
+        "monitor",
+        "vertical"
+      ]
     },
     {
       "details": true,
@@ -215,7 +224,7 @@
         "resetTimes": "Hide",
         "updates": "Every 5 minutes"
       },
-      "version": "1.7.0"
+      "version": "1.8.0"
     },
     {
       "enabled": false,

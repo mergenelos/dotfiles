@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.26.0-beta.20261226212703.2916/stablebar.schema.json",
+  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.26.0-beta.20261229143554.2991/stablebar.schema.json",
   "theme": {
     "id": "catppuccin",
     "version": "1.1.0"
@@ -39,7 +39,8 @@
       "type": "audio",
       "position": "right",
       "details": true,
-      "group": "group-2"
+      "group": "group-2",
+      "layout": null
     },
     {
       "id": "apple",
@@ -61,32 +62,7 @@
       "layout": {
         "children": [
           {
-            "type": "symbol",
-            "source": "icon"
-          },
-          {
-            "type": "field",
-            "field": "text"
-          },
-          {
-            "name": "memorychip",
-            "type": "symbol"
-          },
-          {
-            "children": [
-              {
-                "field": "memory",
-                "type": "field"
-              },
-              {
-                "text": "%",
-                "type": "text"
-              }
-            ],
-            "style": {
-              "spacing": 0
-            },
-            "type": "row"
+            "type": "systemHalo"
           }
         ],
         "type": "row"
@@ -114,18 +90,7 @@
       "position": "right",
       "type": "battery",
       "group": "group",
-      "layout": {
-        "children": [
-          {
-            "type": "battery"
-          },
-          {
-            "field": "text",
-            "type": "field"
-          }
-        ],
-        "type": "row"
-      }
+      "layout": null
     },
     {
       "details": true,
@@ -165,7 +130,27 @@
       "id": "quick-toggles",
       "position": "right",
       "type": "quickToggles",
-      "group": "group-3"
+      "group": "group-3",
+      "tiles": [
+        "wifi",
+        "bluetooth",
+        "keepAwake",
+        "brightness",
+        "darkMode",
+        "nightShift",
+        "trueTone",
+        "mirror",
+        "desktopIcons",
+        "dockAutohide",
+        "doNotDisturb",
+        "lockScreen",
+        "screenshot",
+        "colorPicker",
+        "cameraMirror",
+        "emptyTrash",
+        "ejectDisks",
+        "screenSaver"
+      ]
     },
     {
       "id": "widget-13883784",
@@ -183,7 +168,8 @@
       "id": "widget-954d062e",
       "position": "right",
       "type": "network",
-      "group": "group"
+      "group": "group",
+      "layout": null
     },
     {
       "id": "widget-bc7d2934",
@@ -224,7 +210,7 @@
         "resetTimes": "Hide",
         "updates": "Every 5 minutes"
       },
-      "version": "1.8.0"
+      "version": "1.8.1"
     },
     {
       "enabled": false,
@@ -424,7 +410,7 @@
   },
   "providers": {
     "inputSource": {
-      "label": "language",
+      "label": "icon",
       "type": "inputSource"
     },
     "system": {

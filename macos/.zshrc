@@ -1,9 +1,46 @@
+# Antigen
+source /opt/homebrew/share/antigen/antigen.zsh
+
+# Load the oh-my-zsh's library
+antigen use oh-my-zsh
+
+# Bundles from the default repo (robbyrussell's oh-my-zsh)
+antigen bundle git
+antigen bundle heroku
+antigen bundle pip
+antigen bundle lein
+antigen bundle command-not-found
+
+# Antigen bundles
+antigen bundle zsh-users/zsh-completions
+antigen bundle zsh-users/zsh-syntax-highlighting
+antigen bundle zsh-users/zsh-autosuggestions
+antigen bundle zsh-users/zsh-history-substring-search 
+antigen bundle marlonrichert/zsh-autocomplete@main
+antigen bundle MichaelAquilina/zsh-you-should-use
+antigen bundle zsh-users/fizsh
+antigen bundle wfxr/forgit@main
+antigen bundle Aloxaf/fzf-tab
+#antigen bundle jeffreytse/zsh-vi-mode
+# Not currently working properly with antigen
+#antigen bundle olets/zsh-abbr@main
+# Load the theme.
+#antigen theme robbyrussell
+
+# Tell Antigen that you're done
+antigen apply
+
+# Autostart scripts
 #sh ~/.config/scripts/tmux_zsh_autostart.sh
 
+
+# Homebrew settings
 export HOMEBREW_NO_AUTO_UPDATE=1
 export HOMEBREW_NO_ENV_HINTS=1
 #export HOMEBREW_DOWNLOAD_CONCURRENCY=1
 
+
+# zsh settings 
 HISTFILE=~/.zsh_history # location of the history file
 HISTFILESIZE=100000 # history limit of the file on disk
 HISTSIZE=200000 # current session's history limit
@@ -19,7 +56,6 @@ setopt HIST_IGNORE_SPACE         # Don\'t record an entry starting with a space.
 setopt HIST_SAVE_NO_DUPS         # Don\'t write duplicate entries in the history file.
 setopt HIST_REDUCE_BLANKS        # Remove superfluous blanks before recording entry.
 
-fastfetch;
 
 # Completion styling
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
@@ -29,35 +65,27 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 
 
-source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
-source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
-source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-source /opt/homebrew/share/zsh-history-substring-search/zsh-history-substring-search.zsh
-source /opt/homebrew/share/zsh-you-should-use/you-should-use.plugin.zsh
-
-
+# Loading programs
 # load completions
 autoload -U compinit && compinit
-
-
 # load fzf keybindings and completions
 eval "$(fzf --zsh)"
-
 # start Starship prompt
 eval "$(starship init zsh)"
-
 # start zoxide
 eval "$(zoxide init --cmd cd zsh)"
-# z command can be used instead of cd 
-# zi is equavlant of fzf for zoxide 
-# while typing out terms use 'z locationName space tab' to show related locatins in zi form
+# start thefuck 
+eval $(thefuck --alias)
+# Print out beautiful shell
+fastfetch;
 
-#exports
+
+# Exports
 export BROWSER=/usr/bin/firefox
 export TERMINAL=/opt/homebrew/bin/kitty
-export EDITOR=/usr/bin/vim
+export EDITOR=/opt/homebrew/bin/nvim
 export VISUAL=/opt/homebrew/bin/code
-export FILEMANAGER=/usr/bin/pcmanfm
+export FILEMANAGER=/opt/homebrew/bin/yazi
 export MENU=/home/mak/.config/rofi/bin/launcher_text
 export DMENU="dmenu_run -fn 'UbuntuMono Nerd Font:pixelsize=18' -nb '#073642' -nf '#888888' -sb '#00BAA7' -sf '#ffffff' -i -p 'Run:'"
 export TMUX_CONF=~/.config/tmux/tmux.conf
@@ -70,11 +98,21 @@ export LESS_TERMCAP_so=$'\E[01;47;34m'
 export LESS_TERMCAP_ue=$'\E[0m'
 export LESS_TERMCAP_us=$'\E[01;36m'
 export LESS=-r
-
 # set ls and eza colors
-export LS_COLORS="$(vivid generate catppuccin-mocha)"
+#export LS_COLORS="$(vivid generate catppuccin-latte)"
+# add ~/.local/bin/ to path
+export PATH="$HOME/.local/bin:$PATH"
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/mergenelos/.lmstudio/bin"
+# Abbr settings
+export ABBR_SET_EXPANSION_CURSOR=1
+#export ABBR_SET_LINE_CURSOR=1
+export ABBR_EXPAND_PUSH_ABBREVIATION_TO_HISTORY=1
+export ABBR_GET_AVAILABLE_ABBREVIATION=1
+export ABBR_LOG_AVAILABLE_ABBREVIATION=1
 
-## Alias section
+
+# Alias section
 alias cp="cp -i"                                                # Confirm before overwriting something
 alias df='df -h'                                                # Human-readable sizes
 alias free='free -m'                                            # Show sizes in MB
@@ -114,13 +152,24 @@ alias keepLook=entr
 alias pping=prettyping
 alias jupyterlab="/opt/homebrew/opt/jupyterlab/bin/jupyter-lab"
 
+
+# Functions
 function minicondaInit()
 {
   eval "$(conda "shell.$(basename "${SHELL}")" hook)"
 }
-export PATH="$HOME/.local/bin:$PATH"
 
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:/Users/mergenelos/.lmstudio/bin"
-# End of LM Studio CLI section
+# Sync dark/light themes
+sync_appearance() {
+  if [[ "$(defaults read -g AppleInterfaceStyle 2>/dev/null)" == "Dark" ]]; then
+    export BAT_THEME="Catppuccin Frappe"
+    export LS_COLORS="$(vivid generate catppuccin-frappe)"
+  else
+    export BAT_THEME="Catppuccin Latte"
+    export LS_COLORS="$(vivid generate catppuccin-latte)"
+  fi
+}
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd sync_appearance
 
+# END OF FILE

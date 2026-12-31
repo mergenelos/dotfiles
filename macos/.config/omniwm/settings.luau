@@ -219,6 +219,7 @@ local settings: OmniWMSettings = {
         workspaceSwitchWrapAround = true,
         tileSettingsWindow = true,
         workspaceSlideDirection = "horizontal",
+        animationFeel = "gentle",
     },
     gestures = {
         dwindleGroupDragAcrossDisplays = "group",
@@ -226,7 +227,7 @@ local settings: OmniWMSettings = {
         invertDirection = true,
         mouseResizeModifier = "off",
         mouseWheelSensitivity = 1,
-        overviewGestureEnabled = false,
+        overviewGestureEnabled = true,
         overviewGestureFingerCount = 4,
         scrollEnabled = true,
         scrollModifierKey = "controlOptionCommandShift",
@@ -1306,6 +1307,7 @@ local settings: OmniWMSettings = {
         shrinkToFit = false,
         singleWindowFit = "fill",
         visibleContainerCount = 1,
+        picturesWhileSliding = true,
     },
     overview = {
         backdrop = {
@@ -1338,7 +1340,7 @@ local settings: OmniWMSettings = {
                 red = 0.3,
             },
         },
-        zoom = 1,
+        zoom = 0.7,
     },
     quakeTerminal = {
         animationDuration = 0.2,
@@ -1352,6 +1354,13 @@ local settings: OmniWMSettings = {
         position = "top",
         provider = "kitty",
         widthPercent = 70,
+        kitty = {
+            placement = {
+                heightPercent = 70,
+                position = "top",
+                widthPercent = 70,
+            },
+        },
     },
     routing = {
         arrangements = {
@@ -1392,7 +1401,7 @@ local settings: OmniWMSettings = {
         enabled = false,
         showAppNames = false,
         showIcon = true,
-        showLayout = false,
+        showLayout = true,
         showWorkspaceName = false,
         useWorkspaceId = false,
     },
@@ -1410,6 +1419,7 @@ local settings: OmniWMSettings = {
         order = "omniLayout",
         scope = "allWorkspaces",
         showFooter = true,
+        look = "picture",
     },
     workspaceBar = {
         autoHide = false,

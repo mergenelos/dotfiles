@@ -108,6 +108,8 @@ return {
                 inactiveIconOpacity = 0.5,
                 showLabels = true,
                 edgeReveal = true,
+                showItemBackgrounds = true,
+                showAccentHighlights = true,
             },
             scheme = "vibrant",
         },

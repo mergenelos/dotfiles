@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.26.0-beta.20261229143554.2991/stablebar.schema.json",
+  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.27.0-beta.20261230195004.3054/stablebar.schema.json",
   "theme": {
     "id": "catppuccin",
     "version": "1.1.0"
@@ -13,7 +13,9 @@
     "hoverDelay": 1000,
     "inlineHoverControls": false,
     "motion": "smooth",
-    "revealOnHover": "all"
+    "revealOnHover": "all",
+    "showOnFullScreen": false,
+    "sounds": false
   },
   "widgets": [
     {
@@ -30,7 +32,8 @@
         "indicator": "background",
         "indicatorStyle": {
           "placement": "cell"
-        }
+        },
+        "corners": "round"
       },
       "group": "group-4"
     },
@@ -123,8 +126,12 @@
       "group": "group-3",
       "hidden": [],
       "shown": [
-        "symbol"
-      ]
+        "symbol",
+        {
+          "app": "com.raycast.macos"
+        }
+      ],
+      "itemDisplay": null
     },
     {
       "id": "quick-toggles",
@@ -480,6 +487,15 @@
           "clock"
         ]
       }
+    }
+  },
+  "trackpad": {
+    "emptyBarForceClick": "editBar"
+  },
+  "dropZone": {
+    "enabled": true,
+    "shelf": {
+      "autoRemoveAfterDrag": true
     }
   }
 }

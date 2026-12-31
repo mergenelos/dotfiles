@@ -18,3 +18,6 @@ export PATH
 case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
 
 export PATH="$HOME/.elan/bin:$PATH"
+
+# Added by swiftly
+. '/Users/mergenelos/.swiftly/env.sh'

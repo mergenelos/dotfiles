@@ -8,12 +8,27 @@ antigen use oh-my-zsh
 antigen bundle git
 antigen bundle heroku
 antigen bundle pip
+antigen bundle uv
 antigen bundle lein
-antigen bundle command-not-found
+## Messes with thefuck
+#antigen bundle command-not-found
+antigen bundle vscode
+#antigen bundle zoxide
+#antigen bundle starship
+antigen bundle rust
+antigen bundle python
+#antigen bundle zsh-syntax-highlighting
+#antigen bundle zsh-autosuggestions
+## Not currently working
+#antigen bundle zellij
+#antigen bundle thefuck
+#antigen bundle fzf
+antigen bundle colored-man-pages
 
 # Antigen bundles
 antigen bundle zsh-users/zsh-completions
 antigen bundle zsh-users/zsh-syntax-highlighting
+antigen bundle zdharma-continuum/fast-syntax-highlighting
 antigen bundle zsh-users/zsh-autosuggestions
 antigen bundle zsh-users/zsh-history-substring-search 
 antigen bundle marlonrichert/zsh-autocomplete@main
@@ -22,9 +37,9 @@ antigen bundle zsh-users/fizsh
 antigen bundle wfxr/forgit@main
 antigen bundle Aloxaf/fzf-tab
 #antigen bundle jeffreytse/zsh-vi-mode
-# Not currently working properly with antigen
+## Not currently working properly with antigen
 #antigen bundle olets/zsh-abbr@main
-# Load the theme.
+## Load the theme.
 #antigen theme robbyrussell
 
 # Tell Antigen that you're done

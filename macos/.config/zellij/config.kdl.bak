@@ -494,3 +494,5 @@ theme_light "catppuccin-latte"
 // Whether to show the current mode's keys in a corner while the bar that would show them is hidden
 // default is true
 // mode_hints_when_bars_hidden false
+explicit_theme_hue "dark"
+pane_frame_style "full"

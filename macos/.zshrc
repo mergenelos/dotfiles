@@ -91,6 +91,12 @@ eval "$(starship init zsh)"
 eval "$(zoxide init --cmd cd zsh)"
 # start thefuck 
 eval $(thefuck --alias)
+# command not found
+#HOMEBREW_COMMAND_NOT_FOUND_HANDLER="$(brew --repository)/Library/Homebrew/command-not-found/handler.sh"
+#if [ -f "$HOMEBREW_COMMAND_NOT_FOUND_HANDLER" ]; then
+#  source "$HOMEBREW_COMMAND_NOT_FOUND_HANDLER";
+#fi
+
 # Print out beautiful shell
 fastfetch;
 

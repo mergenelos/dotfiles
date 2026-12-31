@@ -124,14 +124,28 @@
       "position": "right",
       "type": "menuBarItems",
       "group": "group-3",
-      "hidden": [],
-      "shown": [
-        "symbol",
+      "hidden": [
         {
-          "app": "com.raycast.macos"
+          "app": "com.apple.controlcenter",
+          "item": "live-activity-pill-com.apple.accessibility.AXVisualSupportAgent"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "live-activity-pill-com.apple.MediaRemoteUIService"
+        },
+        {
+          "app": "com.apple.TextInputMenuAgent"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.clock"
         }
       ],
-      "itemDisplay": null
+      "shown": [
+        "symbol"
+      ],
+      "itemDisplay": null,
+      "rightClickInMenuBar": true
     },
     {
       "id": "quick-toggles",

@@ -1307,7 +1307,7 @@ local settings: OmniWMSettings = {
         shrinkToFit = false,
         singleWindowFit = "fill",
         visibleContainerCount = 1,
-        picturesWhileSliding = true,
+        picturesWhileSliding = false,
     },
     overview = {
         backdrop = {
